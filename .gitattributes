@@ -1,0 +1,2 @@
+# 仓库里一律用 LF（Godot 脚本、测试里的多行字符串在 CRLF 下会出问题）
+* text=auto eol=lf
