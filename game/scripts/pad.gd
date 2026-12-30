@@ -315,7 +315,7 @@ static func use(pad: bool) -> void:
 ## 键名换成现在这个设备的写法；手柄上没有的返回空。ctx 写 "place"：摆工位时
 static func key(k: String, ctx := "") -> String:
 	if not on:
-		return k
+		return Keys.name(k)                        # 键盘：Mac 上 F1–F5、F11 写成 ⌘1–⌘5、⌃⌘F（keys.gd）
 	var raw := "空格" if k == Lang.t("空格") else "回车" if k == Lang.t("回车") else k
 	if ctx == "place" and raw in PLACE_NAMES:
 		return PLACE_NAMES[raw]

@@ -48,8 +48,12 @@ func _ready() -> void:
 	_list.add_theme_constant_override("separation", 6)
 	sc.add_child(_list)
 	v.add_child(sc)
-	v.add_child(Hud.label("N 招人　P 许可　O 设置　H 请示
-Esc 关掉对话　F11 全屏", 14, "#8a93a6"))
+	var keys := Hud.label("", 14, "#8a93a6")         # 键名跟着设备、系统换（Pad.key：手柄写手柄键，Mac 上 F11 写成 ⌃⌘F）
+	var fill := func(): keys.text = _keyline([["N", Lang.t("招人")], ["P", Lang.t("许可")], ["O", Lang.t("设置")], ["H", Lang.t("请示")]]) + "
+" + _keyline([["Esc", Lang.t("关掉对话")], ["F11", Lang.t("全屏")]])
+	fill.call()
+	Pad.watch(fill)
+	v.add_child(keys)
 	_empty.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_empty.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_empty.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
@@ -144,3 +148,7 @@ func _process(dt: float) -> void:
 	if _tick > 0.5:
 		_tick = 0.0
 		refresh()
+
+## 一行按键说明：“N 招人　P 许可……”，手柄上没有的键不写
+static func _keyline(pairs: Array) -> String:
+	return "　".join(pairs.filter(func(x): return Pad.key(x[0]) != "").map(func(x): return "%s %s" % [Pad.key(x[0]), x[1]]))

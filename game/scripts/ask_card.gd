@@ -134,6 +134,9 @@ func _input(ev: InputEvent) -> void:
 	if visible and ev is InputEventMouseButton and ev.pressed and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED and ev.button_index in [MOUSE_BUTTON_WHEEL_UP, MOUSE_BUTTON_WHEEL_DOWN]:
 		scroll(1 if ev.button_index == MOUSE_BUTTON_WHEEL_DOWN else -1)
 		get_viewport().set_input_as_handled()
+	elif visible and ev is InputEventPanGesture and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:      # Mac 触控板双指滑
+		_detail.get_v_scroll_bar().value += ev.delta.y * 20.0
+		get_viewport().set_input_as_handled()
 
 ## 往下（1）/ 往上（-1）翻一点；手柄走路时用十字键上下（pad.gd）
 func scroll(d: int) -> void:

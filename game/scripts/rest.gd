@@ -76,7 +76,7 @@ func stop() -> void:
 func _input(ev: InputEvent) -> void:
 	if not on or not (ev is InputEventKey or ev is InputEventMouseButton or ev is InputEventJoypadButton):
 		return
-	if ev is InputEventKey and ev.keycode in PASS:
+	if ev is InputEventKey and (ev.keycode in PASS or Keys.fullscreen(ev)):      # 全屏快捷键（F11、Alt+Enter、Mac 的 ⌃⌘F）照样能用
 		return
 	get_viewport().set_input_as_handled()
 	if ev.pressed and not ev.is_echo() and _age > 0.4 and not _going and not (ev is InputEventMouseButton and ev.button_index > MOUSE_BUTTON_MIDDLE):

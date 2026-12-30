@@ -45,6 +45,7 @@ var quality_id := "medium"            ## 玩家选的：某一档，或者 "auto
 var level_id := "medium"              ## 现在实际用的那一档（自动时由 auto_q 挑）
 var auto_q = preload("res://scripts/auto_quality.gd").new(self)      ## 自动选画质（2026-12-30）
 var power := Power.new()
+var win := WindowMode.new()          ## 窗口 / 全屏（2026-12-30）
 var minimal := false                  ## 极简模式（设置里切换）：不画办公室，只有员工名单和对话
 var views: Array:                  ## 窗外有哪几套：只列本场景的（窗外文件里写 scene，不写算 office；太空只给星际战舰）
 	get:
@@ -269,6 +270,8 @@ func _ready() -> void:
 	auto_q.changed.connect(func(_l): hud.mood.mark(mood()))
 	set_quality(dev.opt("quality", first_quality(dev.testing())))
 	get_tree().create_timer(3.0).timeout.connect(_log_pixels)      # 窗口摆好（全屏）以后再记
+	add_child(win)                                 # 窗口 / 全屏：设置、F11、Mac 的 ⌃⌘F、绿色按钮（window_mode.gd）
+	win.start(not dev.testing())
 	power.watch = not dev.testing()
 	if power.watch:
 		add_child(power)
@@ -1422,18 +1425,21 @@ func _unhandled_input(ev: InputEvent) -> void:
 func _unhandled_key_input(ev: InputEvent) -> void:
 	if not ev.pressed or ev.echo or placer.active:
 		return
-	if ev.physical_keycode in [KEY_1, KEY_2, KEY_3, KEY_4] and hud.asks.key(ev.physical_keycode - KEY_1):
+	var code := Keys.code(ev)                      # Mac：⌘1–⌘5 当成 F1–F5（Mac 上 F 那一排要按 fn，2026-12-30）
+	if (ev.ctrl_pressed or ev.meta_pressed or ev.alt_pressed) and code == ev.physical_keycode:
+		return                                     # Ctrl / ⌘ / Alt 组合键是系统和输入框的（Mac 上 ⌘M 最小化、⌘H 隐藏、⌘C 复制……），不当成游戏键
+	if code in [KEY_1, KEY_2, KEY_3, KEY_4] and hud.asks.key(code - KEY_1):
 		get_viewport().set_input_as_handled()
 		return
 	if hud.is_open():
 		return
-	if minimal and not ev.physical_keycode in [KEY_N, KEY_O, KEY_P, KEY_H, KEY_F11, KEY_ESCAPE]:
+	if minimal and not code in [KEY_N, KEY_O, KEY_P, KEY_H, KEY_ESCAPE]:
 		return
-	Stall.mark(Lang.t("按键 %s") % OS.get_keycode_string(ev.physical_keycode))
+	Stall.mark(Lang.t("按键 %s") % OS.get_keycode_string(code))
 	var used := true
 	var who: Dictionary = staff.get(target.occupant, {}) if target and target.occupant != "" else {}
 	var empty := target != null and target.occupant == "" and not target.temp
-	match ev.physical_keycode:
+	match code:
 		KEY_E:
 			if empty:
 				start_hire(target.id)
@@ -1499,9 +1505,6 @@ func _unhandled_key_input(ev: InputEvent) -> void:
 		KEY_F5:
 			set_weather(_next(weathers, weather_id))
 			hud.toast(Mats.weather["name"])
-		KEY_F11:
-			var full := DisplayServer.window_get_mode() == DisplayServer.WINDOW_MODE_FULLSCREEN
-			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED if full else DisplayServer.WINDOW_MODE_FULLSCREEN)
 		KEY_H:
 			hud.asks.fold(hud.asks.visible)
 		KEY_ESCAPE:

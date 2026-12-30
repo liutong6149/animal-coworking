@@ -305,7 +305,7 @@ func _ready() -> void:
 	_chips.visible = false
 	left.add_child(_chips)
 	_clip.text = Lang.t("＋ 文件")
-	_clip.tooltip_text = Lang.t("带上文件或图片。也可以 Ctrl+V 粘贴，或者把文件拖进窗口")
+	_clip.tooltip_text = Keys.text(Lang.t("带上文件或图片。也可以 Ctrl+V 粘贴，或者把文件拖进窗口"))      # Mac 上写 ⌘V
 	_clip.focus_mode = Control.FOCUS_NONE
 	_clip.size_flags_vertical = Control.SIZE_SHRINK_END
 	_clip.pressed.connect(func():
@@ -620,7 +620,7 @@ func _build_viewer(left: VBoxContainer, root: Control) -> void:
 	_single.tooltip_text = Lang.t("多页的文件：一页一页看，还是像书一样两页并排（D）")
 	_single.toggled.connect(func(on): _set_single(on))
 	_read.add_child(_single)
-	for b in [[Lang.t("－"), Lang.t("缩小（Ctrl+滚轮、减号）"), 1.0 / 1.4], [Lang.t("＋"), Lang.t("放大（Ctrl+滚轮、加号）；放大后按住拖动"), 1.4], [Lang.t("整页"), Lang.t("回到整页（0）"), 0.0]]:
+	for b in [[Lang.t("－"), Keys.text(Lang.t("缩小（Ctrl+滚轮、减号）")), 1.0 / 1.4], [Lang.t("＋"), Keys.text(Lang.t("放大（Ctrl+滚轮、加号）；放大后按住拖动")), 1.4], [Lang.t("整页"), Lang.t("回到整页（0）"), 0.0]]:
 		var x := Button.new()
 		x.text = b[0]
 		x.tooltip_text = b[1]
@@ -639,6 +639,9 @@ func _build_viewer(left: VBoxContainer, root: Control) -> void:
 	_zoom.add_child(_big_info)
 
 func _on_view_input(ev: InputEvent) -> void:
+	if ev is InputEventPanGesture:                 # Mac 触控板双指上下滑：翻页（触控板不发滚轮，发的是这个）
+		_pan_flip(ev.delta.y)
+		return
 	if not ev is InputEventMouseButton or not ev.pressed:
 		return
 	match ev.button_index:
@@ -654,7 +657,7 @@ func _on_view_input(ev: InputEvent) -> void:
 func _on_big_input(ev: InputEvent) -> void:
 	if ev is InputEventMouseButton and ev.pressed and ev.button_index in [MOUSE_BUTTON_WHEEL_UP, MOUSE_BUTTON_WHEEL_DOWN]:
 		var up: bool = ev.button_index == MOUSE_BUTTON_WHEEL_UP
-		if ev.ctrl_pressed:
+		if ev.ctrl_pressed or Keys.mac() and ev.meta_pressed:      # Mac 上 ⌘+滚轮
 			_big.zoom_at(ev.position, 1.15 if up else 1.0 / 1.15)
 		elif _big.zoom > 1.0:
 			_big.drag(Vector2(0, 90 if up else -90))
@@ -678,6 +681,25 @@ func _on_big_input(ev: InputEvent) -> void:
 		if _dragged or ev.position.distance_to(_press) > 5.0:
 			_dragged = true
 			_big.drag(ev.relative)
+	elif ev is InputEventMagnifyGesture:           # 触控板双指捏合：放大缩小
+		_big.zoom_at(ev.position, ev.factor)
+		_big_info_text()
+		_big.accept_event()
+	elif ev is InputEventPanGesture:               # 触控板双指滑：放大了就挪，没放大就翻页
+		if _big.zoom > 1.0:
+			_big.drag(-ev.delta * 12.0)
+		else:
+			_pan_flip(ev.delta.y)
+		_big.accept_event()
+
+## 触控板一次滑动会连着来很多小段：攒够一段再翻一页
+var _pan := 0.0
+func _pan_flip(dy: float) -> void:
+	_pan += dy
+	if absf(_pan) >= 3.0 and is_instance_valid(_st):
+		_st.flip(1 if _pan > 0.0 else -1)
+		_pan = 0.0
+		_big_info_text()
 
 func _zoom_by(k: float) -> void:
 	if k <= 0.0:
@@ -697,7 +719,7 @@ func _big_info_text() -> void:
 	if not _zoom.visible or not is_instance_valid(_st):
 		return
 	var n := Works.total(_st.works[_st.showing()]) if _st.showing() >= 0 else 1
-	var bigger := Lang.t("　%s 缩放") % "LB / RB" if Pad.on else Lang.t("　Ctrl+滚轮放大")      # 手柄：LB/RB 缩放（pad.gd）
+	var bigger := Lang.t("　%s 缩放") % "LB / RB" if Pad.on else Keys.text(Lang.t("　Ctrl+滚轮放大"))      # 手柄：LB/RB 缩放（pad.gd）；Mac 上写 ⌘
 	_big_info.text = _info.text + Lang.t("　　　← → 换一样") + (Lang.t("　↑ ↓ 翻页") if n > 1 else "") + (Lang.t("　放大 %d%%，按住拖动") % roundi(_big.zoom * 100) if _big.zoom > 1.0 else bigger) + Lang.t("　%s 返回") % Pad.key("Esc")
 
 ## 用电脑上的程序打开正显示的这一样，窗口弹在游戏外面

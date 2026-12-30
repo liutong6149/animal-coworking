@@ -132,6 +132,7 @@ func _ready() -> void:
 	_rows["quality"]["auto"] = auto
 	_lines["quality"].add_child(auto)
 	_lines["quality"].add_child(_level_tag)
+	_window_row(gfx)
 	_either(gfx, Lang.t("帧数"), "fps", Power.default_fps(), [["30", "30"], ["60", "60"], [Lang.t("不限"), "0"]], Lang.t("每秒最多画几帧；越少越省显卡"))
 	_either(gfx, Lang.t("极简模式"), "mini", false, [[Lang.t("关（看办公室）"), false], [Lang.t("开（只留名单和对话）"), true]], Lang.t("极简模式：不显示办公室，只留员工名单和对话，最省电脑。随时能换回来"))
 	_either(gfx, Lang.t("在后台时"), "rest", true, [[Lang.t("省电"), true], [Lang.t("照常"), false]], Lang.t("切到别的窗口时每秒只画 %d 帧，员工照常干活") % Power.AWAY)
@@ -310,6 +311,31 @@ func _either(v: VBoxContainer, words: String, key: String, fallback: Variant, am
 				chosen.emit("lang", x[1])
 			paced.emit())
 
+## 显示方式：窗口 / 全屏（2026-12-30，Mac 上 F11 被系统占了）。记进设置；F11、Mac 的 ⌃⌘F 和绿色按钮换了也跟着亮（window_mode.gd）
+var _win_btns := []
+func _window_row(v: VBoxContainer) -> void:
+	var line := _line(v, Lang.t("显示方式"))
+	var tip := Lang.t("快捷键：%s") % ("⌃⌘F" if Keys.mac() else "F11 / Alt+Enter")
+	for x in [[Lang.t("窗口"), false], [Lang.t("全屏"), true]]:
+		var b := Hud.button(x[0], tip)
+		b.toggle_mode = true
+		b.pressed.connect(func():
+			WindowMode.set_full(x[1])
+			_sync_window())
+		line.add_child(b)
+		_win_btns.append([b, x[1]])
+	_sync_window()
+
+func _sync_window() -> void:
+	if WindowMode.me and not WindowMode.me.changed.is_connected(_on_window):
+		WindowMode.me.changed.connect(_on_window)
+	var f := WindowMode.wanted()
+	for p in _win_btns:
+		p[0].set_pressed_no_signal(p[1] == f)
+
+func _on_window(_full: bool) -> void:
+	_sync_window()
+
 func _line(v: VBoxContainer, words: String, wide := 72) -> HBoxContainer:
 	var h := HBoxContainer.new()
 	h.add_theme_constant_override("separation", 8)
@@ -348,6 +374,7 @@ func took(paths: Array) -> void:
 	_say.text = juke.add(paths)
 
 func open(cur: Dictionary, busy := 0) -> void:
+	_sync_window()
 	_tabs["stats"].visible = stats_page.get_child_count() > 0
 	if not _tabs[page_now].visible:
 		show_page("scene")

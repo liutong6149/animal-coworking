@@ -1069,6 +1069,7 @@ func _selftest() -> void:
 				await _open_test()
 			"pad":
 				await _pad_ui_test()
+				await _mac_keys_test()
 	if clear_last and "desk" in parts:
 		await _scene_clear_test()
 	_finish("自检")
@@ -3530,6 +3531,98 @@ func _pad_test(st: Station) -> void:
 	hud.asks.done("qp3")
 	hud.asks.clear()
 	pad.device = -1
+
+## Mac 键位和全屏（老板 2026-12-30 在 Mac 上试）：F 那一排要按 fn、F11 被系统占了。假装是 Mac 测：⌘1–⌘5 当 F1–F5、⌃⌘F 全屏、提示写 ⌘ 键；
+## 设置“画面”页的 窗口 / 全屏 记进设置，和快捷键一致；面板开着、休息页也认全屏键；Windows 上 F11、Alt+Enter
+func _mac_keys_test() -> void:
+	var hud: Hud = office.hud
+	hud.close()
+	office._resume()
+	await _rest(0.1)
+	var press := func(k: Key, meta := false, ctrl := false, alt := false):
+		for d in [true, false]:
+			var e := InputEventKey.new()
+			e.keycode = k
+			e.physical_keycode = k
+			e.meta_pressed = meta
+			e.ctrl_pressed = ctrl
+			e.alt_pressed = alt
+			e.pressed = d
+			Input.parse_input_event(e)
+			await get_tree().process_frame
+	WindowMode.set_full(false)
+	Keys.pretend = 1
+	hud._keys.text = hud._key_bar()
+	check(Keys.name("F4") == "⌘4" and Pad.key("F11") == "⌃⌘F" and Pad.key("F1") == "⌘1" and Pad.key("E") == "E" and Keys.text("Ctrl+V 粘贴") == "⌘V 粘贴", "假装是 Mac：F 键写成 ⌘ 键（⌘4、⌃⌘F），别的键不变，Ctrl+ 写成 ⌘")
+	check(hud._keys.text.contains("⌘4") and hud._keys.text.contains("⌃⌘F") and not hud._keys.text.contains("F11"), "Mac 上左下角那条写 ⌘4 排工位、⌃⌘F 全屏（%s）" % hud._keys.text.replace("\n", " / "))
+	var th := Mats.theme_name
+	var tm: String = office.time_id
+	await press.call(KEY_1, true)
+	await press.call(KEY_2, true)
+	await _rest(0.1)
+	check(Mats.theme_name != th and office.time_id != tm, "Mac 上 ⌘1 换装潢、⌘2 换昼夜（不用按 fn）")
+	await press.call(KEY_M, true)
+	await press.call(KEY_C, false, true)
+	await _rest(0.2)
+	check(not office.placer.active and not hud.meet.visible, "⌘M（Mac 最小化）、Ctrl+C 这类组合键不当成游戏键（不会挪工位、开会）")
+	office.placer.stop()
+	hud.close()
+	office._resume()
+	office.set_theme(th)
+	office.set_time(tm)
+	var ans := []
+	var rec := func(id, how): ans.append([id, how])
+	hud.answer.connect(rec)
+	hud.asks.add(ASK.merged({"id": "qmac"}, true))
+	_key(KEY_H)
+	await _rest(0.8)
+	await press.call(KEY_1, true)
+	await _rest(0.1)
+	check(ans.is_empty() and hud.asks.visible, "有人举手时按 ⌘1 不会当成“这次允许”")
+	hud.answer.disconnect(rec)
+	hud.asks.done("qmac")
+	hud.asks.clear()
+	await press.call(KEY_F, true, true)
+	await _rest(0.1)
+	var on1 := WindowMode.wanted()
+	office.start_mood()
+	await _rest(0.2)
+	var btns: Array = hud.mood._win_btns
+	var lit := func() -> bool: return btns.filter(func(p): return p[0].button_pressed and p[1]).size() == 1
+	var lit1: bool = lit.call()
+	await press.call(KEY_F, true, true)          # 设置开着也认
+	await _rest(0.1)
+	check(on1 and lit1 and not WindowMode.wanted() and not lit.call(), "Mac 上 ⌃⌘F 切全屏，设置开着也认；设置里“全屏”跟着亮 / 灭")
+	(btns.filter(func(p): return p[1])[0][0] as Button).pressed.emit()
+	await _rest(0.1)
+	check(WindowMode.wanted() and Prefs.take("window", "") == "full" and lit.call(), "设置里点“全屏”：记进设置（下次开门照旧）")
+	(btns.filter(func(p): return not p[1])[0][0] as Button).pressed.emit()
+	await _rest(0.1)
+	check(not WindowMode.wanted() and Prefs.take("window", "") == "windowed", "设置里点“窗口”：换回窗口")
+	hud.close()
+	office._resume()
+	await _rest(0.1)
+	office.start_rest()
+	await _rest(0.7)
+	await press.call(KEY_F11)
+	await _rest(0.2)
+	check(office.rest.on and WindowMode.wanted(), "休息页上按 F11：切全屏，不会退出休息页")
+	office.rest.stop()
+	await _rest(1.5)
+	hud.close()
+	office._resume()
+	Keys.pretend = 0
+	WindowMode.set_full(false)
+	await press.call(KEY_F11)
+	var f11 := WindowMode.wanted()
+	await press.call(KEY_ENTER, false, false, true)
+	var alt := not WindowMode.wanted()
+	await press.call(KEY_F, true, true)
+	check(f11 and alt and not WindowMode.wanted() and Pad.key("F11") == "F11", "Windows：F11、Alt+Enter 切全屏，⌃⌘F 不算；键名照旧写 F11")
+	Keys.pretend = -1
+	WindowMode.set_full(false)
+	hud._keys.text = hud._key_bar()
+	await _rest(0.1)
 
 ## 只用手柄把面板走一遍（老板 2026-12-30 用真 Xbox 手柄试：看板滚不动、对话放大后点不到“显示文件”）：
 ## 每个面板能用手柄打开、右摇杆滚得动（鼠标不在列表上也行）、B 退得出去

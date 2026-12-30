@@ -16,6 +16,7 @@ var note := ""
 var sit := ""                      ## 正对着的空工位
 var rot := 0.0
 var pos := Vector2.ZERO
+var _pan := 0.0                    ## 触控板滑动攒的量
 var _blocked := Vector3.INF        ## 试过会把路堵死的位置
 var _ghost: Station
 var _mat := StandardMaterial3D.new()
@@ -111,6 +112,11 @@ func _unhandled_input(ev: InputEvent) -> void:
 			MOUSE_BUTTON_LEFT: _confirm()
 			MOUSE_BUTTON_RIGHT: _cancel()
 			_: used = false
+	elif ev is InputEventPanGesture:               # Mac 触控板双指滑：和滚轮一样转方向（攒够一段转 90°）
+		_pan += ev.delta.y
+		if absf(_pan) >= 3.0:
+			rot = fposmod(rot + (90.0 if _pan < 0.0 else -90.0), 360)
+			_pan = 0.0
 	elif ev is InputEventKey and ev.pressed and not ev.echo:
 		match ev.physical_keycode:
 			KEY_R: rot = fposmod(rot + 90, 360)
