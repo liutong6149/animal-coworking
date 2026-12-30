@@ -7,7 +7,11 @@
 A cozy 3D office where your real AI coding agents work as little animals.
 Each employee is a real Claude Code, Codex, Gemini CLI or OpenCode session on your own computer: you hire them, give them tasks, watch their screens, approve what they want to do, and pat them on the head.
 
-> Early version for Windows, plus an unsigned test build for Mac. Made for fun, by one person and a team of agents.
+<p align="center"><img src="docs/demo.gif" alt="An animal employee draws a picture that appears on its monitor" width="640"></p>
+
+<p align="center"><b><a href="https://github.com/liutong6149/animal-coworking/releases/latest">⬇ Download for Windows / Mac</a></b></p>
+
+> Early version for Windows, plus an unsigned test build for Mac. Made for fun, by one person and a team of agents. It's a hobby project, so replies to issues may be slow.
 
 ## What you can do
 
@@ -39,7 +43,7 @@ The game is free, open source and runs only on your computer. OpenAI allows loca
 
 ## Download and run
 
-1. Download the zip for your system from the Releases page and unzip it anywhere.
+1. Download the zip for your system from the [Releases page](https://github.com/liutong6149/animal-coworking/releases/latest) and unzip it anywhere.
 2. **Windows**: run `Animal Coworking.exe` (the Chinese build calls it `动物工友会.exe`). The program is not signed, so Windows SmartScreen may warn the first time: click "More info", then "Run anyway".
 3. **Mac**: move `Animal Coworking.app` to Applications. It is not signed by Apple, so the first time right-click (or Control-click) it, choose Open, then Open again. If macOS still refuses, open System Settings → Privacy & Security and click "Open Anyway". The first start can take a while.
 4. Your company is saved in the `AnimalOffice` folder in your home folder (`%USERPROFILE%\AnimalOffice` on Windows, `~/AnimalOffice` on Mac). Deleting the program does not delete it.

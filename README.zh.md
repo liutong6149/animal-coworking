@@ -7,7 +7,11 @@
 一间温馨的 3D 办公室，你电脑上真正的 AI 编程助手在这里是坐在工位上的小动物。
 每位员工都是你自己电脑上真实的 Claude Code、Codex、Gemini CLI 或 OpenCode 会话：招人、派活、看它们的屏幕、批准它们想做的事，也可以摸摸头。
 
-> 早期版本，支持 Windows，另有一个没签名的 Mac 测试版。业余做着玩，一个人加一队 agent 一起做的。
+<p align="center"><img src="docs/demo.gif" alt="小动物画好的画出现在它的显示器上" width="640"></p>
+
+<p align="center"><b><a href="https://github.com/liutong6149/animal-coworking/releases/latest">⬇ 下载 Windows / Mac 版</a></b></p>
+
+> 早期版本，支持 Windows，另有一个没签名的 Mac 测试版。业余做着玩，一个人加一队 agent 一起做的。个人项目，Issues 回复可能比较慢。
 
 ## 能做什么
 
@@ -39,7 +43,7 @@
 
 ## 下载和运行
 
-1. 在 Releases 页面下载你系统对应的 zip，解压到任意位置。
+1. 在 [Releases 页面](https://github.com/liutong6149/animal-coworking/releases/latest)下载你系统对应的 zip，解压到任意位置。
 2. **Windows**：运行 `动物工友会.exe`（英文版叫 `Animal Coworking.exe`）。程序没有签名，第一次打开时 Windows 可能弹出"已保护你的电脑"：点"更多信息"，再点"仍要运行"。
 3. **Mac**：把 `Animal Coworking.app` 拖进"应用程序"。它没有苹果签名，第一次要右键（或按住 Control 点）它，选"打开"，再点"打开"。如果还是打不开，去"系统设置 → 隐私与安全性"，点"仍要打开"。第一次启动会慢一些。
 4. 公司存在你用户文件夹里的 `AnimalOffice` 里（Windows 是 `%USERPROFILE%\AnimalOffice`，Mac 是 `~/AnimalOffice`）。删掉程序不会删掉它。

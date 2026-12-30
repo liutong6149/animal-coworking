@@ -25,7 +25,7 @@ PICK = [
 FAKE_KEEP = {'fake_claude.mjs', 'far_home.js', 'fake_gemini.mjs', 'fake_codex_server.mjs', 'fake_gemini_acp.mjs', 'fake_opencode_acp.mjs', 'fake_ssh_win.mjs'}
 # 录音原件：只要 game/assets/music/CREDITS.md 里写了出处的
 SOURCES_KEEP = {'birds.ogg', 'cicada1.ogg', 'crickets.mp3', 'rain_drips.ogg', 'rain_soft.ogg', 'traffic_ignasd.ogg'}
-TOP = ('LICENSE', 'LICENSE.md', 'LICENSE.txt', 'README.md', 'README.zh.md', 'README_en.md', 'README.en.md', 'CREDITS.md', 'THIRD_PARTY_NOTICES.md')
+TOP = ('LICENSE', 'LICENSE.md', 'LICENSE.txt', 'README.md', 'README.zh.md', 'README_en.md', 'README.en.md', 'CREDITS.md', 'THIRD_PARTY_NOTICES.md', '.gitattributes')
 
 GITIGNORE = """# 运行和编辑时生成的
 node_modules/
@@ -97,7 +97,7 @@ def secret_words() -> list[str]:
     return sorted({w.strip() for w in words if len(w.strip()) >= 3 and w.strip().lower() not in ('gmail.com', 'outlook.com', 'qq.com', '163.com', 'user', 'admin', 'root')}, key=len, reverse=True)
 
 
-BINARY = {'.png', '.jpg', '.jpeg', '.webp', '.glb', '.gltf', '.bin', '.ogg', '.mp3', '.wav', '.ttf', '.otf', '.woff', '.woff2', '.exe', '.ico', '.res', '.scn', '.ctex', '.blend'}
+BINARY = {'.png', '.gif', '.jpg', '.jpeg', '.webp', '.glb', '.gltf', '.bin', '.ogg', '.mp3', '.wav', '.ttf', '.otf', '.woff', '.woff2', '.exe', '.ico', '.res', '.scn', '.ctex', '.blend'}
 # 程序里本来就有的固定 GUID（Windows 接口、WebSocket 协议、测试里一看就是假的编号）
 KNOWN_UUID = {'bcc18b79-ba16-442f-80c4-8a59c30c463b', '258eafa5-e914-47da-95ca-c5ab0dc85b11', '11111111-2222-3333-4444-555555555555', '99999999-2222-3333-4444-555555555555'}
 # 对话编号：真的 UUID 第三段第一位是版本号 1~8；测试录音里换上的假编号写的是 0，不算
