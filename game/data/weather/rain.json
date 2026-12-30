@@ -1,0 +1,14 @@
+{
+ "name": "下雨", "order": 2,
+ "sun": 0.1,
+ "sky": 0.8,
+ "grey": 0.86,
+ "tone": "#B4C0CA",
+ "dim": 0.62,
+ "fog": 1.15,
+ "fog_from": 9,
+ "fog_to": 105,
+ "rain": 1.0,
+ "wet": 1.0,
+ "mist": 0.75
+}

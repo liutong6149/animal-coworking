@@ -1,0 +1,13 @@
+{
+ "name": "背阳面", "order": 12, "scene": "ship", "scenery": ["space"],
+ "_说明": "星际战舰转到行星背阳的一面：没有直射光，窗外是行星的夜面，屋里的灯偏暖、台灯亮起来。",
+ "sun": {"yaw": 62, "pitch": -30, "energy": 0.0, "color": "#FFF6EA"},
+ "sky": {"top": "#000000", "horizon": "#05070C", "cloud": "#FFFFFF", "cloud_amount": 0.0, "stars": 0.0, "energy": 1.0},
+ "ceiling": {"energy": 1.2, "light": 2.6, "color": "#FFEBD2"},
+ "lamp": {"energy": 0.9, "light": 0.8, "color": "#FFD39A"},
+ "exposure": 1.05, "gi": 1.1, "glow": 0.45, "fill": 0.06,
+ "bounce": {"energy": 0.3}, "town": {"energy": 0.0}, "shade": {"energy": 0.5},
+ "fog": 0.0,
+ "flat": {"color": "#E9E2D8", "energy": 0.4},
+ "planet": {"day": 0.0, "show": true}
+}

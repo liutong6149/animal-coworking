@@ -1,0 +1,14 @@
+{
+ "name": "下雪", "order": 4,
+ "sun": 0.3,
+ "sky": 0.95,
+ "grey": 0.8,
+ "tone": "#D3DBE4",
+ "dim": 0.85,
+ "fog": 1.1,
+ "fog_from": 12,
+ "fog_to": 115,
+ "flakes": 1.0,
+ "snow": 1.0,
+ "mist": 0.6
+}

@@ -1,0 +1,11 @@
+{
+ "name": "太空",
+ "order": 9,
+ "scene": "ship",
+ "_说明": "星际战舰的窗外：没有地面，天空换成星空（shaders/space_sky.gdshader），远处一颗行星（shaders/ship_planet.gdshader）。planet：at 位置、r 半径、sun 向阳的方向，颜色都能写。ambient：屋里的底光（太空的天是黑的，不能拿天光当底光）。不下雨不下雪。",
+ "space": {
+  "planet": {"at": [1400, -700, -1900], "r": 900, "sun": [-0.2, 0.55, 0.8]}
+ },
+ "ambient": {"color": "#C9D4E4", "energy": 0.5},
+ "sounds": {"day": [["ship_hum", -15], ["ship_air", -22]], "night": [["ship_hum", -15], ["ship_air", -22]], "rain": [["ship_hum", -15]], "snow": [["ship_hum", -15]]}
+}

@@ -1,0 +1,26 @@
+{
+  "_说明": "气闸（大门）：外墙正中是接穿梭机的舱门，员工从这里进出。位置在户型的 gate。坐标和办公楼的房间一样：x 沿走廊那面墙（站在走廊看进去从右往左），z 往里。",
+  "scene": "ship",
+  "fixed": true,
+  "no_desks": true,
+  "map": "#D8C7A6",
+  "name": "气闸",
+  "note": "大门",
+  "w": 6,
+  "d": 7,
+  "floor": "floor_deck",
+  "lights": [1, 2],
+  "front": [{"type": "door", "at": 4.6, "w": 1.6, "_说明": "门开在左边那头；盖在另一头离这一边正中更近的舱位时，ring_plan 把整间左右翻过来，门总是开在靠舰桥门的那头"}],
+  "back": [],
+  "outer": {"type": "door", "at": 3.0, "w": 1.3, "outside": true},
+  "side": [{"at": 4.6, "w": 1.6}],
+  "desks": [],
+  "props": [
+    {"prop": "bench", "x": 1.2, "z": 3.5, "rot": 90},
+    {"prop": "filing_cabinet", "x": 5.55, "z": 1.6, "rot": -90},
+    {"prop": "filing_cabinet", "x": 5.55, "z": 2.4, "rot": -90},
+    {"prop": "filing_cabinet", "x": 5.55, "z": 3.2, "rot": -90},
+    {"prop": "big_plant", "x": 0.7, "z": 0.7, "rot": 40}
+  ],
+  "order": 0
+}

@@ -1,0 +1,4 @@
+{
+ "name": "平静", "order": 11, "scene": "ship", "scenery": ["space"],
+ "_说明": "星际战舰的“天气”：和昼夜相乘的倍数照旧（sun、sky……），另外 meteors 流星雨多密、nebula 星云多浓（1 是平常）、warp 跃迁的光线多密（0 到 1）。"
+}

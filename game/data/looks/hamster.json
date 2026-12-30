@@ -1,0 +1,22 @@
+{
+ "name": "团子仓鼠",
+ "species": "仓鼠",
+ "model": "hamster",
+ "voice": 1.34,
+ "scale": 1.0,
+ "fur": "#EDB46A",
+ "fur2": "#FFFBF2",
+ "pink": "#FFB7AE",
+ "dark": "#8A5A36",
+ "cloth": "#8FA8E0",
+ "cloth_trim": "#738FCF",
+ "accent": "#E8505B",
+ "accessories": ["daisy"],
+ "coats": [
+  {"id": "base", "name": "金丝熊"},
+  {"id": "pudding", "name": "布丁", "fur": "#FBE0A6", "fur2": "#FFFFFF", "dark": "#E9B869"},
+  {"id": "grey", "name": "三线", "fur": "#9A9490", "fur2": "#FFFFFF", "dark": "#3F3A3A"},
+  {"id": "white", "name": "银狐", "fur": "#FBFAF8", "fur2": "#FFFFFF", "dark": "#CFC8C4"},
+  {"id": "spots", "name": "奶牛", "fur": "#FFFDF9", "fur2": "#FFFFFF", "dark": "#FFFDF9", "pattern": "patch", "a": "#46403F", "b": "#46403F", "grain": 8.0, "cover": 0.42}
+ ]
+}

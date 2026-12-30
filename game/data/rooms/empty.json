@@ -1,0 +1,23 @@
+{
+  "map": "#ECE8DD",
+  "name": "空房间",
+  "note": "什么都没有，工位自己摆",
+  "w": 5,
+  "d": 4.6,
+  "floor": "floor_wood",
+  "accent": "back",
+  "lights": [2, 1],
+  "front": [
+    {"type": "door", "at": 1.2, "w": 1.1},
+    {"type": "glass", "at": 3.4, "w": 2.4}
+  ],
+  "back": [
+    {"at": 2.5, "w": 2.4}
+  ],
+  "side": [
+    {"at": 2.4, "w": 2.0}
+  ],
+  "desks": [],
+  "props": [],
+  "order": 9
+}

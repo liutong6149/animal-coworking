@@ -1,0 +1,12 @@
+{
+ "name": "白昼", "order": 31, "scene": "ship", "scenery": ["titan"],
+ "_说明": "停在泰坦上：浓浓的橙色雾霾，太阳只是一团暗暗的光，天上隐约一颗带环的土星。",
+ "sun": {"yaw": 30, "pitch": -50, "energy": 0.9, "color": "#FFD39A"},
+ "sky": {"top": "#8C5024", "horizon": "#E09C55", "cloud": "#E8AE6C", "cloud_amount": 0.85, "stars": 0.0, "energy": 0.9},
+ "ceiling": {"energy": 1.3, "light": 2.4, "color": "#FFF2E2"},
+ "lamp": {"energy": 0.6, "light": 0.2, "color": "#FFD9A0"},
+ "exposure": 1.05, "gi": 1.0, "glow": 0.3, "fill": 0.14,
+ "bounce": {"energy": 0.3}, "town": {"energy": 0.0}, "shade": {"energy": 0.3},
+ "fog": 2.6,
+ "flat": {"color": "#F2D8B8", "energy": 0.45}
+}

@@ -1,0 +1,130 @@
+{
+  "name": "星际战舰",
+  "_说明": "环形户型：中间是八边形舰桥（老板的位子和 6 个控制台），外面一圈环形走廊，走廊外沿四条直边各能盖 12 米的舱室。由 ring_plan.gd 展开（不是 plan.gd 的直走廊）。ring 里是尺寸：舰桥内切半径、走廊外沿离中心多远、外沿四角切掉多少、舱室进深。房间的位置写法：side 是哪一边（north/east/south/west），x 是沿这一边从哪开始（北、南两边是世界 x，东、西两边是世界 z，范围 span）。gate 是气闸（大门），占一格、不能拆。",
+  "scene": "ship",
+  "version": 3,
+  "height": 2.9,
+  "scenery": "space",
+  "theme": "ship_white",
+  "ring": {
+    "bridge": 6.0,
+    "hull": 8.6,
+    "chamfer": 2.6,
+    "depth": 7.0
+  },
+  "sides": [
+    "north",
+    "east",
+    "south",
+    "west"
+  ],
+  "span": [
+    -6,
+    6
+  ],
+  "boss": "",
+  "least": 0,
+  "corridor": {
+    "name": "环形走廊",
+    "floor": "floor_deck"
+  },
+  "gate": {
+    "side": "south",
+    "x": -6,
+    "kind": "ship_airlock"
+  },
+  "grow": ["ship_hall", "ship_cabin"],
+  "doors": "auto",
+  "desk_raise": 9,
+  "board_name": "飞船状态",
+  "time": "ship_sun",
+  "weather": "ship_calm",
+  "swap": {
+    "desk": "console",
+    "monitor": "console_screen",
+    "partition": "console_panel",
+    "partition_side": "",
+    "drawer": "",
+    "keyboard": "",
+    "mouse": "",
+    "deskpad": "",
+    "pinboard": "",
+    "lamp": "",
+    "speaker": "",
+    "penpot": "",
+    "chair": "pilot_chair",
+    "exec_desk": "captain_console",
+    "window": "window_oct",
+    "door_leaf": "hatch",
+    "meeting_table": "holo_table",
+    "coffee_bar": "ship_dispenser",
+    "snack_machine": "ship_vending",
+    "sofa": "ship_sofa",
+    "tv_stand": "ship_holo_tv",
+    "beanbag": "sleep_pod",
+    "pingpong": "ship_pong",
+    "dining_table": "ship_table",
+    "stool": "ship_stool",
+    "buffet": "food_counter",
+    "pendant": "ship_pendant",
+    "treadmill": "ship_treadmill",
+    "dumbbell_rack": "ship_weights",
+    "punching_bag": "ship_bag",
+    "water_cooler": "ship_water"
+  },
+  "boss_chair": "captain_chair",
+  "outfits": [
+    {
+      "id": "uniform",
+      "name": "舰队制服",
+      "cloth": "#2B3A57",
+      "wear": [
+        "fleet_badge"
+      ],
+      "keep": [
+        "face"
+      ]
+    },
+    {
+      "id": "suit",
+      "name": "宇航服",
+      "cloth": "#EEF1F5",
+      "wear": [
+        "helmet"
+      ],
+      "keep": []
+    }
+  ],
+  "spawn": [
+    -3.0,
+    17.4
+  ],
+  "player": {
+    "x": 0.0,
+    "z": 4.3,
+    "yaw": 0
+  },
+  "rooms": [],
+  "stations": [
+    {
+      "id": "A1",
+      "x": -1.0,
+      "z": -5.0,
+      "rot": 0
+    },
+    {
+      "id": "A2",
+      "x": 1.0,
+      "z": -5.0,
+      "rot": 0
+    },
+    {
+      "id": "A3",
+      "x": 3.536,
+      "z": -3.536,
+      "rot": 315
+    }
+  ],
+  "props": [],
+  "employees": []
+}

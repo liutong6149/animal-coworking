@@ -1,0 +1,22 @@
+{
+ "name": "可可熊",
+ "species": "熊",
+ "model": "bear",
+ "voice": 0.76,
+ "scale": 1.0,
+ "fur": "#A9774F",
+ "fur2": "#EBCFA8",
+ "pink": "#F5A896",
+ "dark": "#5A3A28",
+ "cloth": "#F3C35A",
+ "cloth_trim": "#DDA940",
+ "accent": "#F0733F",
+ "accessories": ["necktie"],
+ "coats": [
+  {"id": "base", "name": "棕熊"},
+  {"id": "polar", "name": "北极熊", "fur": "#F7F5F0", "fur2": "#FFFFFF", "dark": "#D9D2C8"},
+  {"id": "black", "name": "黑熊", "fur": "#3E383C", "fur2": "#D8B48A"},
+  {"id": "honey", "name": "蜂蜜", "fur": "#E2A553", "fur2": "#FFF0CF"},
+  {"id": "pinkish", "name": "草莓", "fur": "#E8AEB2", "fur2": "#FFF1EE"}
+ ]
+}

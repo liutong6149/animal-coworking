@@ -1,0 +1,22 @@
+{
+ "name": "豆包柴犬",
+ "species": "柴犬",
+ "model": "shiba",
+ "voice": 0.9,
+ "scale": 1.0,
+ "fur": "#E2A05C",
+ "fur2": "#FFF7E8",
+ "pink": "#FFB0A0",
+ "dark": "#6A4630",
+ "cloth": "#6DB08A",
+ "cloth_trim": "#549873",
+ "accent": "#F0733F",
+ "accessories": ["glasses"],
+ "coats": [
+  {"id": "base", "name": "赤柴"},
+  {"id": "black", "name": "黑柴", "fur": "#3D3636", "fur2": "#F1D9B8"},
+  {"id": "cream", "name": "白柴", "fur": "#F6E8D3", "fur2": "#FFFFFF"},
+  {"id": "sesame", "name": "胡麻", "fur": "#A4724A", "fur2": "#FFF3E0", "pattern": "patch", "a": "#5B4334", "b": "#7A5538", "grain": 30.0, "cover": 0.45, "soft": 0.16},
+  {"id": "spots", "name": "斑点", "fur": "#FBF9F6", "fur2": "#FFFFFF", "pattern": "patch", "a": "#3A363A", "b": "#3A363A", "grain": 26.0, "cover": 0.24}
+ ]
+}

@@ -1,0 +1,4 @@
+{
+ "name": "晴天", "order": 1,
+ "_说明": "天气。sun、sky、fog 是和时间相乘的倍数，grey 是天空变灰的程度，wet/snow 是地面湿、积雪的程度，rain/flakes 是雨、雪下多大。"
+}

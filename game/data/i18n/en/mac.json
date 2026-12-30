@@ -1,0 +1,6 @@
+{
+ "_说明": "Mac 版才会显示的几句（host.gd、opener.gd、hire_panel.gd、far_box.gd 里 Host.mac() 分支）的英文。键是中文原文，一字不改。",
+ "在访达里打开了 %s": "Opened %s in Finder",
+ "加一个存对话的文件夹，或者用你自己的 ssh 连远程电脑": "Add a folder that stores conversations, or connect to a remote computer with your own ssh",
+ "看看这台电脑上还有没有别的 .claude / .codex 文件夹": "Look for other .claude / .codex folders on this computer"
+}

@@ -1,0 +1,24 @@
+{
+ "name": "汽水企鹅",
+ "species": "企鹅",
+ "model": "penguin",
+ "voice": 1.08,
+ "scale": 1.0,
+ "fur": "#3A4256",
+ "fur2": "#FFFFFF",
+ "pink": "#FFB6A8",
+ "dark": "#20242F",
+ "beak": "#F6A03A",
+ "cloth": "#F08A6B",
+ "cloth_trim": "#DD7256",
+ "accent": "#E8505B",
+ "accessories": ["scarf"],
+ "fit": 0.98,
+ "coats": [
+  {"id": "base", "name": "藏青"},
+  {"id": "emperor", "name": "帝企鹅", "fur": "#2B2A30", "fur2": "#FFFDF6", "pink": "#F9C24E", "beak": "#EE8B4A"},
+  {"id": "blue", "name": "小蓝", "fur": "#5E8FC2", "fur2": "#F6FAFF"},
+  {"id": "chick", "name": "灰宝宝", "fur": "#A7ABB3", "fur2": "#F4F4F2", "beak": "#5A5560"},
+  {"id": "mint", "name": "薄荷", "fur": "#6DB9A4", "fur2": "#FBFFFC"}
+ ]
+}

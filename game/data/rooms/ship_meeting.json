@@ -1,0 +1,24 @@
+{
+  "scene": "ship",
+  "map": "#C8D6EC",
+  "name": "会议舱",
+  "note": "按 C 召集员工来开会",
+  "most": 1,
+  "w": 6,
+  "d": 7,
+  "floor": "floor_deck",
+  "accent": "back",
+  "lights": [2, 2],
+  "no_desks": true,
+  "front": [{"type": "door", "at": 4.6, "w": 1.6, "_说明": "门开在左边那头；盖在另一头离这一边正中更近的舱位时，ring_plan 把整间左右翻过来，门总是开在靠舰桥门的那头"}],
+  "back": [{"at": 1.4, "w": 1.6}, {"at": 4.6, "w": 1.6}],
+  "side": [{"at": 3.5, "w": 1.8}],
+  "meeting": {"x": 3.0, "z": 2.7, "r": 2.2, "seats": 8, "step": 23},
+  "desks": [],
+  "props": [
+    {"prop": "big_plant", "x": 0.6, "z": 6.35, "rot": 20},
+    {"prop": "big_plant", "x": 5.4, "z": 6.35, "rot": 70},
+    {"prop": "water_cooler", "x": 0.55, "z": 0.55, "rot": 0}
+  ],
+  "order": 4
+}

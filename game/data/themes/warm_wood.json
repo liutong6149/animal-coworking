@@ -1,0 +1,111 @@
+{
+ "name": "暖木奶油",
+ "base": "clear_blue",
+ "slots": {
+  "wood": {
+   "kind": "wood",
+   "color": "#B98352",
+   "color2": "#935F36",
+   "rough": 0.5
+  },
+  "fabric": {
+   "kind": "fabric",
+   "color": "#8FA67E",
+   "color2": "#A5B994",
+   "rough": 0.95
+  },
+  "trim": {
+   "color": "#7A5638",
+   "rough": 0.55
+  },
+  "pad": {
+   "kind": "fabric",
+   "color": "#6B7F5E",
+   "color2": "#7C906E",
+   "rough": 0.95
+  },
+  "sign": {
+   "color": "#5B4030",
+   "rough": 0.55
+  },
+  "accent": {
+   "color": "#DE8A6A",
+   "rough": 0.6
+  },
+  "cabinet": {
+   "color": "#F3E9DA",
+   "rough": 0.5
+  },
+  "wall": {
+   "kind": "wall",
+   "color": "#FBF3E6",
+   "rough": 0.9
+  },
+  "wall_accent": {
+   "kind": "wall",
+   "color": "#E9D3B4",
+   "rough": 0.9
+  },
+  "ceiling": {
+   "kind": "wall",
+   "color": "#FFFBF3",
+   "rough": 0.95,
+   "energy_from": "bounce"
+  },
+  "skirting": {
+   "color": "#9A6E47",
+   "rough": 0.6
+  },
+  "floor": {
+   "kind": "wood",
+   "color": "#D3A878",
+   "color2": "#BA8A5A",
+   "rough": 0.45
+  },
+  "rug": {
+   "kind": "carpet",
+   "color": "#A9BE98",
+   "color2": "#98AF86",
+   "rough": 1.0
+  },
+  "rug2": {
+   "kind": "carpet",
+   "color": "#EDE5D2",
+   "color2": "#E0D5BC",
+   "rough": 1.0
+  },
+  "sofa": {
+   "kind": "fabric",
+   "color": "#D9B48A",
+   "color2": "#E5C6A0",
+   "rough": 0.95
+  },
+  "floor_wood": {
+   "kind": "wood",
+   "color": "#B98352",
+   "color2": "#9A683D",
+   "rough": 0.45
+  },
+  "wall_lounge": {
+   "kind": "wall",
+   "color": "#DCE8CF",
+   "rough": 0.9
+  },
+  "floor_gym": {
+   "kind": "carpet",
+   "color": "#7D7466",
+   "color2": "#6C6457",
+   "rough": 1.0
+  },
+  "wall_gym": {
+   "kind": "wall",
+   "color": "#F7D9C4",
+   "rough": 0.9
+  },
+  "wall_library": {
+   "kind": "wall",
+   "color": "#D9DEC6",
+   "rough": 0.9
+  }
+ }
+}

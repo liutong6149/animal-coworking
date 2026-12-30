@@ -1,0 +1,28 @@
+{
+  "map": "#D9DDF3",
+  "name": "领导办公室",
+  "note": "一张大桌，给升职的员工",
+  "w": 3.4,
+  "d": 4.2,
+  "floor": "floor_wood",
+  "accent": "left",
+  "lights": [1, 1],
+  "front": [
+    {"type": "glass", "at": 1.0, "w": 1.5},
+    {"type": "door", "at": 2.5, "w": 1.1}
+  ],
+  "back": [
+    {"at": 1.35, "w": 1.9}
+  ],
+  "side": [],
+  "desks": [
+    {"x": 0.72, "z": 2.35, "rot": 90, "big": true}
+  ],
+  "props": [
+    {"prop": "bookshelf", "x": 2.75, "z": 3.92, "rot": 180},
+    {"prop": "big_plant", "x": 0.42, "z": 3.76, "rot": 20},
+    {"prop": "floor_lamp", "x": 3.05, "z": 3.2},
+    {"prop": "picture", "x": 3.275, "z": 2.0, "y": 1.7, "rot": -90}
+  ],
+  "order": 3
+}

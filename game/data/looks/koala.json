@@ -1,0 +1,21 @@
+{
+ "name": "尤加利考拉",
+ "species": "考拉",
+ "model": "koala",
+ "voice": 0.94,
+ "scale": 1.0,
+ "fur": "#A4ABB5",
+ "fur2": "#F3F2F0",
+ "pink": "#F6B7B4",
+ "dark": "#4A4A52",
+ "cloth": "#F2C36B",
+ "cloth_trim": "#DDA94C",
+ "accent": "#F0733F",
+ "accessories": [],
+ "coats": [
+  {"id": "base", "name": "灰"},
+  {"id": "brown", "name": "奶茶", "fur": "#C2A48A", "fur2": "#FBF1E4"},
+  {"id": "rose", "name": "藕粉", "fur": "#D9B3B8", "fur2": "#FFF5F4"},
+  {"id": "dark", "name": "深灰", "fur": "#6C7280", "fur2": "#DDE0E6"}
+ ]
+}

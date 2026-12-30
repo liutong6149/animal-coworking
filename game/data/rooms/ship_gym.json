@@ -1,0 +1,37 @@
+{
+  "scene": "ship",
+  "map": "#E8CFC8",
+  "name": "健身舱",
+  "note": "对着舷窗跑步、举重、打沙袋、拉伸",
+  "w": 6,
+  "d": 7,
+  "floor": "floor_deck",
+  "accent": "back",
+  "accent_slot": "wall_gym",
+  "lights": [2, 2],
+  "no_desks": true,
+  "front": [{"type": "door", "at": 4.6, "w": 1.6, "_说明": "门开在左边那头；盖在另一头离这一边正中更近的舱位时，ring_plan 把整间左右翻过来，门总是开在靠舰桥门的那头"}],
+  "back": [{"at": 1.6, "w": 1.8}, {"at": 4.4, "w": 1.8}],
+  "side": [{"at": 3.5, "w": 1.6}],
+  "desks": [],
+  "spots": [
+    {"act": "run", "x": 1.0, "y": 0.125, "z": 6.33, "face": 0, "from": [1.0, 5.3], "stand": true},
+    {"act": "run", "x": 2.2, "y": 0.125, "z": 6.33, "face": 0, "from": [2.2, 5.3], "stand": true},
+    {"act": "punch", "x": 4.6, "z": 5.6, "face": 0},
+    {"act": "stretch", "x": 1.4, "z": 3.4, "face": 180},
+    {"act": "stretch", "x": 2.6, "z": 3.4, "face": 180},
+    {"act": "lift", "x": 4.7, "z": 3.0, "face": -110},
+    {"act": "lift", "x": 4.7, "z": 4.2, "face": -80}
+  ],
+  "props": [
+    {"prop": "treadmill", "x": 1.0, "z": 6.4, "rot": 180},
+    {"prop": "treadmill", "x": 2.2, "z": 6.4, "rot": 180},
+    {"prop": "punching_bag", "x": 4.6, "z": 6.2},
+    {"prop": "yoga_mat", "x": 1.4, "z": 3.4},
+    {"prop": "yoga_mat", "x": 2.6, "z": 3.4},
+    {"prop": "dumbbell_rack", "x": 5.72, "z": 3.6, "rot": -90},
+    {"prop": "water_cooler", "x": 2.9, "z": 0.5, "rot": 0},
+    {"prop": "bench", "x": 0.9, "z": 0.42, "rot": 0}
+  ],
+  "order": 7
+}

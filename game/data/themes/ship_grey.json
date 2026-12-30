@@ -1,0 +1,30 @@
+{
+ "name": "深空灰",
+ "order": 10,
+ "scene": "ship",
+ "base": "clear_blue",
+ "_说明": "星际战舰用：深灰的舱壁、更深的甲板、冷蓝灯带，沉稳的军舰感。槽和星舰白一样（只写和办公楼不一样的）。",
+ "slots": {
+  "wall": {"kind": "wall", "color": "#4C545E", "rough": 0.6},
+  "wall_accent": {"kind": "wall", "color": "#39414B", "rough": 0.62},
+  "ceiling": {"kind": "wall", "color": "#5C646E", "rough": 0.8, "energy_from": "bounce"},
+  "trim": {"color": "#2A3038", "rough": 0.35, "metal": 0.6},
+  "skirting": {"color": "#1E232A", "rough": 0.5},
+  "facade": {"color": "#626A74", "rough": 0.45, "metal": 0.45, "out": 1},
+  "hull": {"color": "#6E7680", "rough": 0.55, "metal": 0.4},
+  "hull_dark": {"color": "#2E343C", "rough": 0.5, "metal": 0.5},
+  "glow": {"kind": "glow", "color": "#58B4FF", "energy": 2.6},
+  "glow_amber": {"kind": "glow", "color": "#FFB347", "energy": 2.0},
+  "floor_deck": {"color": "#1C2026", "rough": 0.6},
+  "floor_bridge": {"color": "#252A31", "rough": 0.52},
+  "floor": {"color": "#1C2026", "rough": 0.6},
+  "door": {"color": "#5A626C", "rough": 0.42, "metal": 0.3},
+  "wood": {"color": "#7E8690", "rough": 0.45, "metal": 0.25},
+  "fabric": {"kind": "fabric", "color": "#666E78", "color2": "#5A626B", "rough": 0.9},
+  "sofa": {"kind": "fabric", "color": "#5E6670", "color2": "#525A63", "rough": 0.9},
+  "cabinet": {"color": "#737B85", "rough": 0.42, "metal": 0.2},
+  "accent": {"color": "#3FA9F5", "rough": 0.5},
+  "rug": {"kind": "carpet", "color": "#232A33", "color2": "#1E242C", "rough": 1.0},
+  "pad": {"kind": "fabric", "color": "#2A323C", "color2": "#323B46", "rough": 0.95}
+ }
+}

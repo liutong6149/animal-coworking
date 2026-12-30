@@ -1,0 +1,30 @@
+{
+ "name": "复古橙",
+ "order": 12,
+ "scene": "ship",
+ "base": "clear_blue",
+ "_说明": "星际战舰用：奶白舱壁、橙红点缀、暖棕甲板，老式科幻片的感觉。槽和星舰白一样（只写和办公楼不一样的）。",
+ "slots": {
+  "wall": {"kind": "wall", "color": "#F3EADB", "rough": 0.6},
+  "wall_accent": {"kind": "wall", "color": "#DE6A3C", "rough": 0.6},
+  "ceiling": {"kind": "wall", "color": "#F8F2E6", "rough": 0.8, "energy_from": "bounce"},
+  "trim": {"color": "#C14A2C", "rough": 0.4, "metal": 0.2},
+  "skirting": {"color": "#5A3E34", "rough": 0.5},
+  "facade": {"color": "#E8DECB", "rough": 0.42, "metal": 0.3, "out": 1},
+  "hull": {"color": "#EEE5D3", "rough": 0.55, "metal": 0.25},
+  "hull_dark": {"color": "#7A4A3A", "rough": 0.5, "metal": 0.3},
+  "glow": {"kind": "glow", "color": "#FFD08A", "energy": 2.1},
+  "glow_amber": {"kind": "glow", "color": "#FF7A3A", "energy": 2.0},
+  "floor_deck": {"color": "#4A3E38", "rough": 0.6},
+  "floor_bridge": {"color": "#5B4A41", "rough": 0.52},
+  "floor": {"color": "#4A3E38", "rough": 0.6},
+  "door": {"color": "#EFE3CD", "rough": 0.42},
+  "wood": {"color": "#F2E8D6", "rough": 0.45},
+  "fabric": {"kind": "fabric", "color": "#EDE2CC", "color2": "#DCCDB2", "rough": 0.9},
+  "sofa": {"kind": "fabric", "color": "#E06A3E", "color2": "#CC5C33", "rough": 0.9},
+  "cabinet": {"color": "#F1E7D5", "rough": 0.42},
+  "accent": {"color": "#E0663A", "rough": 0.5},
+  "rug": {"kind": "carpet", "color": "#8A3C2A", "color2": "#7A3424", "rough": 1.0},
+  "pad": {"kind": "fabric", "color": "#C4502E", "color2": "#B84A2A", "rough": 0.95}
+ }
+}

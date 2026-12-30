@@ -1,0 +1,4 @@
+{
+ "name": "流星雨", "order": 12, "scene": "ship", "scenery": ["space"],
+ "meteors": 1.0
+}

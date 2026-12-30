@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="动物工友会">
+<meta name="theme-color" content="#f7f4ea">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<title>动物工友会</title>
+</head>
+<body>
+<!-- 第一次打开：输钥匙（电脑上 设置 → 手机遥控 里写着） -->
+<section id="login" class="page" hidden>
+  <div class="login-box">
+    <h1 data-t="动物工友会">动物工友会</h1>
+    <p data-t="输入电脑上 &lt;b&gt;设置 → 手机遥控&lt;/b&gt; 里写的钥匙。输一次就记住了。">输入电脑上 <b>设置 → 手机遥控</b> 里写的钥匙。输一次就记住了。</p>
+    <input id="key" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="比如 ab3d-7fgh-k2mn" data-t-placeholder="比如 ab3d-7fgh-k2mn">
+    <button id="key-ok" class="primary" data-t="连上">连上</button>
+    <p id="login-say" class="say"></p>
+  </div>
+</section>
+
+<!-- 名单 -->
+<section id="list" class="page" hidden>
+  <header class="bar">
+    <h1 data-t="动物工友会">动物工友会</h1>
+    <button id="alerts" class="pill" hidden data-t="开提醒">开提醒</button>
+    <span id="online" class="online"></span>
+  </header>
+  <div class="scroll">
+  <p id="quota" class="quota" hidden></p>
+  <div id="asks-all"></div>
+  <div id="people"></div>
+  <p class="foot"><span data-t="招人、盖房间、改设置请在电脑上做。">招人、盖房间、改设置请在电脑上做。</span><a href="#" id="forget" data-t="换一把钥匙">换一把钥匙</a></p>
+  </div>
+</section>
+
+<!-- 和一位员工说话 -->
+<section id="chat" class="page" hidden>
+  <header class="bar">
+    <button id="back" class="icon" aria-label="返回" data-t-label="返回">‹</button>
+    <div class="who"><div id="who-name"></div><div id="who-state" class="dim"></div></div>
+    <button id="menu" class="icon" aria-label="更多" data-t-label="更多">⋯</button>
+  </header>
+  <div id="menu-box" class="menu" hidden>
+    <button id="m-steps">显示过程</button>
+    <button id="m-auto">自动：关</button>
+    <button id="m-refresh" data-t="刷新做过的东西">刷新做过的东西</button>
+  </div>
+  <div id="works" class="works"></div>
+  <div id="log" class="log"></div>
+  <div id="asks-one"></div>
+  <footer class="input">
+    <div id="chips" class="chips"></div>
+    <div class="row">
+      <label class="icon attach" aria-label="带照片" data-t-label="带照片">＋<input id="photo" type="file" accept="image/*" multiple hidden></label>
+      <textarea id="text" rows="1" placeholder="和 ta 说…" data-t-placeholder="和 ta 说…"></textarea>
+      <button id="send" class="primary" data-t="发">发</button>
+      <button id="stop" class="stop" hidden data-t="停">停</button>
+    </div>
+  </footer>
+</section>
+
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+ "name": "星云", "order": 13, "scene": "ship", "scenery": ["space"],
+ "nebula": 2.6,
+ "_星云": "nebula_glory 1 打开大星云（别的天气不写就是 0，只剩一条淡淡的星云带）；glory_a 紫红、glory_b 青蓝、glory_c 亮芯的暖色",
+ "nebula_glory": 1.0,
+ "glory_a": "#9E1AB8",
+ "glory_b": "#0D8CD9",
+ "glory_c": "#FF8C66",
+ "sun": 0.7
+}

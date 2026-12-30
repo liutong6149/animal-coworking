@@ -1,0 +1,13 @@
+{
+ "name": "向阳面", "order": 11, "scene": "ship", "scenery": ["space"],
+ "_说明": "星际战舰在行星向阳的一面：恒星光从窗户斜照进来，行星亮着。天空是星空（space_sky），sky 里的颜色用不上，只是格式要齐。planet：行星亮几分（0 是只剩夜面）、要不要露面（show）。",
+ "sun": {"yaw": 62, "pitch": -30, "energy": 3.0, "color": "#FFF6EA"},
+ "sky": {"top": "#000000", "horizon": "#05070C", "cloud": "#FFFFFF", "cloud_amount": 0.0, "stars": 0.0, "energy": 1.0},
+ "ceiling": {"energy": 1.4, "light": 2.4, "color": "#F4F8FF"},
+ "lamp": {"energy": 0.5, "light": 0.0, "color": "#FFD9A0"},
+ "exposure": 1.0, "gi": 1.0, "glow": 0.3, "fill": 0.1,
+ "bounce": {"energy": 0.3}, "town": {"energy": 0.0}, "shade": {"energy": 0.25},
+ "fog": 0.0,
+ "flat": {"color": "#E6EEF8", "energy": 0.45},
+ "planet": {"day": 1.0, "show": true}
+}

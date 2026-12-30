@@ -1,0 +1,22 @@
+{
+ "name": "枫糖狐",
+ "species": "狐",
+ "model": "fox",
+ "voice": 1.0,
+ "scale": 1.0,
+ "fur": "#E8803F",
+ "fur2": "#FFF6EA",
+ "pink": "#FFB3A2",
+ "dark": "#4A2E26",
+ "cloth": "#4F6FA8",
+ "cloth_trim": "#3E5B90",
+ "accent": "#F0733F",
+ "accessories": [],
+ "coats": [
+  {"id": "base", "name": "赤狐"},
+  {"id": "arctic", "name": "北极狐", "fur": "#F4F6FA", "fur2": "#FFFFFF", "dark": "#A8B2C2"},
+  {"id": "silver", "name": "银狐", "fur": "#4C505E", "fur2": "#E8EBF2", "dark": "#26262E"},
+  {"id": "redpanda", "name": "小熊猫", "fur": "#B9532C", "fur2": "#FFEBD2", "dark": "#3B2420", "pattern": "stripes", "a": "#D98A56"},
+  {"id": "sand", "name": "沙狐", "fur": "#E9CDA0", "fur2": "#FFF8EA", "dark": "#9C7350"}
+ ]
+}

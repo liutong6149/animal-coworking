@@ -1,0 +1,30 @@
+{
+ "name": "暖木舱",
+ "order": 11,
+ "scene": "ship",
+ "base": "clear_blue",
+ "_说明": "星际战舰用：浅木地板、米白舱壁、暖琥珀灯带，住得舒服的飞船。槽和星舰白一样（只写和办公楼不一样的）。",
+ "slots": {
+  "wall": {"kind": "wall", "color": "#F1ECE3", "rough": 0.7},
+  "wall_accent": {"kind": "wall", "color": "#E2D6C2", "rough": 0.72},
+  "ceiling": {"kind": "wall", "color": "#F6F2EA", "rough": 0.85, "energy_from": "bounce"},
+  "trim": {"color": "#8E6E4E", "rough": 0.5},
+  "skirting": {"color": "#6A5038", "rough": 0.55},
+  "facade": {"color": "#DAD2C4", "rough": 0.45, "metal": 0.25, "out": 1},
+  "hull": {"color": "#DDD5C6", "rough": 0.58, "metal": 0.2},
+  "hull_dark": {"color": "#6C6056", "rough": 0.5, "metal": 0.3},
+  "glow": {"kind": "glow", "color": "#FFC47E", "energy": 2.0},
+  "glow_amber": {"kind": "glow", "color": "#FF9E45", "energy": 2.0},
+  "floor_deck": {"kind": "wood", "color": "#CFAE84", "color2": "#B89468", "rough": 0.5},
+  "floor_bridge": {"kind": "wood", "color": "#BE9A6E", "color2": "#A88358", "rough": 0.45},
+  "floor": {"kind": "wood", "color": "#CFAE84", "color2": "#B89468", "rough": 0.5},
+  "door": {"color": "#E8DFD0", "rough": 0.45},
+  "wood": {"kind": "wood", "color": "#DCC29C", "color2": "#C8AB82", "rough": 0.5},
+  "fabric": {"kind": "fabric", "color": "#EDE5D8", "color2": "#DED3C2", "rough": 0.9},
+  "sofa": {"kind": "fabric", "color": "#E5D7C2", "color2": "#D6C6AE", "rough": 0.9},
+  "cabinet": {"color": "#EEE7DB", "rough": 0.45},
+  "accent": {"color": "#E0954A", "rough": 0.5},
+  "rug": {"kind": "carpet", "color": "#7A5E44", "color2": "#6E533B", "rough": 1.0},
+  "pad": {"kind": "fabric", "color": "#8A6E52", "color2": "#94785B", "rough": 0.95}
+ }
+}

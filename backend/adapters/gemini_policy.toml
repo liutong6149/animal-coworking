@@ -1,0 +1,16 @@
+# 动物工友会给 Gemini CLI 员工用的请示规则（gemini.js 用 --policy 传进去，只管这一次，不改你自己的设置）。
+# 跑命令、上网、记长期记忆都先来问（改文件见下面）；问过来以后按公司的规则决定是直接放行还是问老板。
+# 读工作文件夹里的文件、Gemini 自己认定安全的只读命令（ls、cat 这些，只限工作文件夹里），它会直接做。
+
+[[rule]]
+toolName = ["run_shell_command", "web_fetch", "google_web_search", "save_memory", "activate_skill"]
+decision = "ask_user"
+priority = 900
+
+# 改文件：在别人的项目里（default 模式）每次都问；在自己的文件夹里干活时 gemini.js 换成 autoEdit 模式，
+# 工作文件夹里直接改（Gemini 自己会查路径，文件夹外面的照样问），和 Claude Code、Codex 员工一样
+[[rule]]
+toolName = ["write_file", "replace"]
+decision = "ask_user"
+priority = 900
+modes = ["default"]

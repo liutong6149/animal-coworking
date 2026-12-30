@@ -1,0 +1,5 @@
+{
+ "name": "跃迁", "order": 14, "scene": "ship", "scenery": ["space"],
+ "warp": 1.0,
+ "sun": 0.3
+}

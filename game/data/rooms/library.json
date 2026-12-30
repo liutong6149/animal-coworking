@@ -1,0 +1,49 @@
+{
+  "map": "#E3D2BC",
+  "name": "图书馆",
+  "note": "一墙的书、阅览桌和窗边的沙发，安静看会儿书",
+  "optional": true,
+  "w": 7.4,
+  "d": 5,
+  "floor": "floor_wood",
+  "paint": "wall_library",
+  "lights": [2, 1],
+  "no_desks": true,
+  "front": [
+    {"type": "door", "at": 1.1, "w": 1.1},
+    {"type": "glass", "at": 4.4, "w": 3.6}
+  ],
+  "back": [
+    {"at": 5.75, "w": 2.6}
+  ],
+  "side": [],
+  "desks": [],
+  "props": [
+    {"prop": "bookcase", "x": 1.35, "z": 4.76, "rot": 180},
+    {"prop": "bookcase", "x": 3.2, "z": 4.76, "rot": 180},
+    {"prop": "bookcase", "x": 0.24, "z": 2.75, "rot": 90},
+    {"prop": "reading_table", "x": 3.1, "z": 2.2},
+    {"prop": "stool", "x": 2.6, "z": 1.5}, {"prop": "stool", "x": 3.6, "z": 1.5}, {"prop": "stool", "x": 2.6, "z": 2.9}, {"prop": "stool", "x": 3.6, "z": 2.9},
+    {"prop": "rug", "x": 5.85, "z": 2.85, "rot": 0},
+    {"prop": "armchair", "x": 5.2, "z": 3.95, "rot": 165},
+    {"prop": "armchair", "x": 6.75, "z": 2.85, "rot": -90},
+    {"prop": "beanbag", "x": 6.7, "z": 0.75, "rot": -50},
+    {"prop": "globe", "x": 6.35, "z": 4.5},
+    {"prop": "floor_lamp", "x": 6.98, "z": 3.75},
+    {"prop": "big_plant", "x": 7.0, "z": 4.55, "rot": 200},
+    {"prop": "picture", "x": 7.275, "y": 1.7, "z": 2.2, "rot": -90}
+  ],
+  "spots": [
+    {"act": "book", "x": 2.6, "y": 0.43, "z": 1.5, "face": 0, "from": [2.6, 0.95]},
+    {"act": "book", "x": 3.6, "y": 0.43, "z": 1.5, "face": 0, "from": [3.6, 0.95]},
+    {"act": "book", "x": 2.6, "y": 0.43, "z": 2.9, "face": 180, "from": [2.6, 3.5]},
+    {"act": "book", "x": 3.6, "y": 0.43, "z": 2.9, "face": 180, "from": [3.6, 3.5]},
+    {"act": "book", "x": 5.17, "y": 0.41, "z": 3.86, "face": 165, "from": [5.0, 3.2]},
+    {"act": "book", "x": 6.66, "y": 0.41, "z": 2.85, "face": -90, "from": [6.0, 2.85]},
+    {"act": "nap", "x": 6.66, "y": 0.3, "z": 0.8, "face": -50, "from": [6.0, 1.2]},
+    {"act": "browse", "x": 1.35, "z": 4.15, "face": 0},
+    {"act": "browse", "x": 3.2, "z": 4.15, "face": 0},
+    {"act": "browse", "x": 0.85, "z": 2.75, "face": -90}
+  ],
+  "order": 8
+}

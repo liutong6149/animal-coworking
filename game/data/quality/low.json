@@ -1,0 +1,4 @@
+{
+ "name": "省电", "order": 3,
+ "gi": false, "corner": 1, "ceiling": false, "lamp": false, "soft": 1, "sun": 2048, "msaa": 0, "pixels": 1.3
+}

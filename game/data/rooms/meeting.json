@@ -1,0 +1,33 @@
+{
+  "map": "#D5E2F0",
+  "name": "会议室",
+  "note": "按 C 召集员工来开会",
+  "most": 1,
+  "w": 7.4,
+  "d": 6,
+  "floor": "floor_wood",
+  "accent": "back",
+  "lights": [2, 2],
+  "no_desks": true,
+  "front": [
+    {"type": "glass", "at": 1.6, "w": 2.4},
+    {"type": "door", "at": 3.7, "w": 1.3},
+    {"type": "glass", "at": 5.8, "w": 2.4}
+  ],
+  "back": [
+    {"at": 1.45, "w": 2.2},
+    {"at": 5.95, "w": 2.2}
+  ],
+  "side": [
+    {"at": 3.0, "w": 2.2}
+  ],
+  "meeting": {"x": 3.7, "z": 2.15, "r": 2.35, "seats": 8, "step": 23},
+  "desks": [],
+  "props": [
+    {"prop": "big_plant", "x": 0.52, "z": 5.42, "rot": 20},
+    {"prop": "big_plant", "x": 6.88, "z": 5.42, "rot": 70},
+    {"prop": "floor_lamp", "x": 0.4, "z": 0.55},
+    {"prop": "water_cooler", "x": 7.05, "z": 0.75, "rot": -90}
+  ],
+  "order": 4
+}

@@ -1,0 +1,5 @@
+{
+ "name": "薄雾", "order": 22, "scene": "ship", "scenery": ["jungle"],
+ "sun": 0.6, "sky": 0.9, "grey": 0.35, "tone": "#A8D8D0", "dim": 0.85,
+ "fog": 2.0, "fog_from": 6, "fog_to": 80, "mist": 0.9
+}

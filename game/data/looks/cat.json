@@ -1,0 +1,24 @@
+{
+ "name": "麻薯猫",
+ "species": "猫",
+ "model": "cat",
+ "voice": 1.12,
+ "scale": 1.0,
+ "fur": "#F0B777",
+ "fur2": "#FFF9EF",
+ "pink": "#FFB3AE",
+ "dark": "#6A4630",
+ "cloth": "#5E9BD6",
+ "cloth_trim": "#4A84BE",
+ "accent": "#F0733F",
+ "accessories": ["headphones"],
+ "coats": [
+  {"id": "base", "name": "橘白"},
+  {"id": "calico", "name": "三花", "fur": "#FFF8EE", "dark": "#C98B55", "pattern": "patch", "a": "#E58E48", "b": "#4B403D", "grain": 8.5, "cover": 0.42},
+  {"id": "tuxedo", "name": "奶牛", "fur": "#37353D", "fur2": "#FFFFFF", "dark": "#26242B"},
+  {"id": "grey", "name": "蓝灰", "fur": "#8E9AAB", "fur2": "#E9EDF2", "dark": "#566073"},
+  {"id": "siamese", "name": "暹罗", "fur": "#F3E7D6", "fur2": "#FFF9F0", "dark": "#E2D0B8", "pattern": "points", "a": "#5B473D"},
+  {"id": "white", "name": "雪白", "fur": "#FBF8F4", "fur2": "#FFFFFF", "dark": "#EDE6DE"},
+  {"id": "tabby", "name": "虎斑", "fur": "#A99078", "fur2": "#F6EBDD", "dark": "#4E3F35", "pattern": "stripes", "a": "#5C4B3F"}
+ ]
+}

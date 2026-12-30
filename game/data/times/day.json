@@ -1,0 +1,42 @@
+{
+ "name": "白天", "order": 1,
+ "sun": {
+  "yaw": 62,
+  "pitch": -38,
+  "energy": 3.4,
+  "color": "#FFF1DC"
+ },
+ "sky": {
+  "top": "#3A8AE6",
+  "horizon": "#C6E6FB",
+  "cloud": "#FFFFFF",
+  "cloud_amount": 0.46,
+  "stars": 0.0,
+  "energy": 1.1
+ },
+ "ceiling": {
+  "energy": 1.5,
+  "light": 2.6,
+  "color": "#FFF9F0"
+ },
+ "lamp": {
+  "energy": 0.6,
+  "light": 0.0,
+  "color": "#FFD9A0"
+ },
+ "exposure": 1.0,
+ "gi": 1.2,
+ "glow": 0.25,
+ "fill": 0.12,
+ "bounce": {
+  "energy": 0.34
+ },
+ "town": {
+  "energy": 0.0
+ },
+ "shade": {
+  "energy": 0.25
+ },
+ "fog": 0.55,
+ "flat": {"color": "#FFF3E2", "energy": 0.42}
+}

@@ -1,0 +1,18 @@
+{
+  "scene": "ship",
+  "map": "#E3D3EE",
+  "name": "指挥官舱",
+  "note": "1 张大控制台（升为指挥官的员工坐）",
+  "w": 3,
+  "d": 7,
+  "floor": "floor_deck",
+  "lights": [1, 2],
+  "front": [{"type": "door", "at": 1.5, "w": 1.2}],
+  "back": [{"at": 1.5, "w": 1.4}],
+  "side": [{"at": 3.5, "w": 1.6}],
+  "desks": [{"x": 1.5, "z": 5.3, "rot": 180, "big": true}],
+  "props": [
+    {"prop": "big_plant", "x": 0.5, "z": 0.72, "rot": 60}
+  ],
+  "order": 3
+}

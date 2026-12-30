@@ -1,0 +1,20 @@
+{
+ "name": "糯米熊猫",
+ "species": "熊猫",
+ "model": "panda",
+ "voice": 0.84,
+ "scale": 1.0,
+ "fur": "#FBF8F2",
+ "fur2": "#FFFFFF",
+ "pink": "#FFB9AE",
+ "dark": "#2F2C31",
+ "cloth": "#8CC084",
+ "cloth_trim": "#73AB6B",
+ "accent": "#4FA36C",
+ "accessories": ["sprout"],
+ "coats": [
+  {"id": "base", "name": "黑白"},
+  {"id": "brown", "name": "棕白", "fur": "#FBF1E2", "dark": "#8A5F43"},
+  {"id": "blueish", "name": "青花", "fur": "#F7FAFD", "dark": "#3E5C86"}
+ ]
+}

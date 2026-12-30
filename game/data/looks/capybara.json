@@ -1,0 +1,21 @@
+{
+ "name": "豆沙水豚",
+ "species": "水豚",
+ "model": "capybara",
+ "voice": 0.72,
+ "scale": 1.0,
+ "fur": "#A9774E",
+ "fur2": "#D9B188",
+ "pink": "#EE9C86",
+ "dark": "#56382A",
+ "cloth": "#7FB7A6",
+ "cloth_trim": "#669F8E",
+ "accent": "#F59A2E",
+ "accessories": ["mandarin"],
+ "fit": 0.87,
+ "coats": [
+  {"id": "base", "name": "棕"},
+  {"id": "light", "name": "浅棕", "fur": "#CFA271", "fur2": "#F1D6B0", "dark": "#7B5236"},
+  {"id": "dark", "name": "深棕", "fur": "#8C644A", "fur2": "#B28862", "dark": "#3A2620"}
+ ]
+}

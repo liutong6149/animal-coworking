@@ -1,0 +1,37 @@
+{
+  "map": "#F6C9A9",
+  "name": "老板办公室",
+  "note": "你自己的房间",
+  "most": 1,
+  "link": false,
+  "w": 6,
+  "d": 4.8,
+  "floor": "floor_wood",
+  "accent": "back",
+  "lights": [2, 1],
+  "front": [
+    {"type": "door", "at": 1.5, "w": 1.1},
+    {"type": "glass", "at": 3.95, "w": 2.7}
+  ],
+  "back": [
+    {"at": 2.6, "w": 2.4}
+  ],
+  "side": [
+    {"at": 2.6, "w": 2.2}
+  ],
+  "boss_desk": {"x": 2.35, "z": 2.95, "rot": 0},
+  "desks": [],
+  "props": [
+    {"prop": "bookshelf", "x": 0.75, "z": 4.5, "rot": 180},
+    {"prop": "filing_cabinet", "x": 4.35, "z": 4.42, "rot": 180},
+    {"prop": "big_plant", "x": 5.5, "z": 4.3, "rot": 30},
+    {"prop": "rug", "x": 4.75, "z": 2.35, "rot": -90},
+    {"prop": "sofa", "x": 5.45, "z": 2.35, "rot": -90},
+    {"prop": "coffee_table", "x": 4.42, "z": 2.35, "rot": -90},
+    {"prop": "picture", "x": 5.875, "z": 2.35, "y": 1.7, "rot": -90},
+    {"prop": "wall_screen", "x": 5.85, "z": 2.35, "y": 1.62, "rot": -90},
+    {"prop": "floor_lamp", "x": 5.55, "z": 0.75},
+    {"prop": "big_plant", "x": 0.45, "z": 0.42, "rot": 80}
+  ],
+  "order": 10
+}

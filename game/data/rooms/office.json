@@ -1,0 +1,36 @@
+{
+  "map": "#D3E9E1",
+  "name": "小办公室",
+  "note": "4 个工位",
+  "w": 7,
+  "d": 4.6,
+  "floor": "floor_mint",
+  "accent": "right",
+  "accent_slot": "wall_mint",
+  "lights": [2, 2],
+  "front": [
+    {"type": "door", "at": 1.4, "w": 1.1},
+    {"type": "glass", "at": 4.3, "w": 3.3}
+  ],
+  "back": [
+    {"at": 2, "w": 2.2},
+    {"at": 5, "w": 2.2}
+  ],
+  "side": [
+    {"at": 2.5, "w": 2.2}
+  ],
+  "desks": [
+    {"x": 3.3, "z": 0.95, "rot": 0},
+    {"x": 5.45, "z": 0.95, "rot": 0},
+    {"x": 1.95, "z": 3.95, "rot": 180},
+    {"x": 5.05, "z": 3.95, "rot": 180}
+  ],
+  "props": [
+    {"prop": "picture", "x": 6.875, "z": 1.2, "y": 1.7, "rot": -90},
+    {"prop": "big_plant", "x": 0.5, "z": 4.1, "rot": 30},
+    {"prop": "floor_lamp", "x": 0.42, "z": 0.85},
+    {"prop": "big_plant", "x": 6.5, "z": 4.1, "rot": 100},
+    {"prop": "filing_cabinet", "x": 3.5, "z": 4.22, "rot": 180}
+  ],
+  "order": 2
+}

@@ -1,0 +1,19 @@
+{
+ "_说明": "自带的曲子，都是 CC0（作者放弃版权，随便用）。file 放在 assets/music；db 是把几首调到差不多响的音量。加删曲子改这里就行。出处见 assets/music/CREDITS.md",
+ "tracks": [
+  {"file": "chill_lofi.ogg", "name": "Chill Lofi Inspired", "by": "omfgdude", "db": 4},
+  {"file": "lofi_again.ogg", "name": "Lofi Again", "by": "omfgdude", "db": -2},
+  {"file": "apple_cider.ogg", "name": "Apple Cider", "by": "Zane Little Music", "db": -4},
+  {"file": "aug_2_jazz.mp3", "name": "Aug 2 Jazz", "by": "Pro Sensory", "db": 0},
+  {"file": "just_you_and_me.mp3", "name": "Just You and Me", "by": "Pro Sensory", "db": -6},
+  {"file": "exploration.ogg", "name": "Exploration Theme", "by": "Cleyton Kauffman", "db": 7},
+  {"file": "lofi_loop.ogg", "name": "Lofi Hip Hop Loop", "by": "omfgdude", "db": -1},
+  {"file": "mocha_frapp.mp3", "name": "Mocha Frapp", "by": "Pro Sensory", "db": -4},
+  {"file": "ladada_guitar.mp3", "name": "LaDaDa Guitar", "by": "Pro Sensory", "db": -6},
+  {"file": "happy_lofi_day.mp3", "name": "Happy Lofi Day", "by": "Tarush Singhal", "db": -3},
+  {"file": "lofi_hip_hop.ogg", "name": "Lofi Hip Hop", "by": "omfgdude", "db": 2},
+  {"file": "hot_springs_town.ogg", "name": "Hot Springs Town", "by": "Kistol", "db": -2},
+  {"file": "cozy_puzzle.ogg", "name": "Cozy Puzzle", "by": "MintoDog", "db": -6},
+  {"file": "november_snow.mp3", "name": "November Snow", "by": "cynicmusic", "db": -2}
+ ]
+}

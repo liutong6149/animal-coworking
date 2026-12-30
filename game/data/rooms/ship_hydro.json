@@ -1,0 +1,35 @@
+{
+  "scene": "ship",
+  "map": "#C6E8C8",
+  "name": "水培舱",
+  "note": "一排排发光的种植架，来看看菜长得怎么样",
+  "w": 6,
+  "d": 7,
+  "floor": "floor_deck",
+  "accent": "back",
+  "accent_slot": "wall_mint",
+  "lights": [2, 2],
+  "no_desks": true,
+  "front": [{"type": "door", "at": 4.6, "w": 1.6, "_说明": "门开在左边那头；盖在另一头离这一边正中更近的舱位时，ring_plan 把整间左右翻过来，门总是开在靠舰桥门的那头"}],
+  "back": [],
+  "side": [],
+  "desks": [],
+  "_spots说明": "看植物的位置离种植架正面 0.44 米（和图书馆看书架一样；种植架深 0.5，原点在背面），近了伸手会穿进架子里（用户 2026-12-28）",
+  "spots": [
+    {"act": "browse", "x": 1.6, "z": 5.67, "face": 0},
+    {"act": "browse", "x": 4.4, "z": 5.67, "face": 0},
+    {"act": "browse", "x": 1.23, "z": 3.5, "face": -90},
+    {"act": "browse", "x": 4.77, "z": 3.5, "face": 90},
+    {"act": "stretch", "x": 3.0, "z": 2.2, "face": 180}
+  ],
+  "props": [
+    {"prop": "grow_rack", "x": 1.6, "z": 6.55, "rot": 180},
+    {"prop": "grow_rack", "x": 4.4, "z": 6.55, "rot": 180},
+    {"prop": "grow_rack", "x": 0.35, "z": 3.5, "rot": 90},
+    {"prop": "grow_rack", "x": 5.65, "z": 3.5, "rot": -90},
+    {"prop": "big_plant", "x": 2.6, "z": 4.2, "rot": 10},
+    {"prop": "big_plant", "x": 3.4, "z": 4.4, "rot": 80},
+    {"prop": "bench", "x": 2.4, "z": 0.42, "rot": 0}
+  ],
+  "order": 8
+}

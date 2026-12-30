@@ -1,0 +1,2 @@
+{"name": "动物工友会", "short_name": "动物工友会", "start_url": "/", "display": "standalone", "background_color": "#f7f4ea", "theme_color": "#f7f4ea",
+ "icons": [{"src": "icon.png", "sizes": "180x180", "type": "image/png"}, {"src": "icon512.png", "sizes": "512x512", "type": "image/png"}]}

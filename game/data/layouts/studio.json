@@ -1,0 +1,35 @@
+{
+  "name": "小公司",
+  "_\u8bf4\u660e": "公司的平面图：中间一条走廊，房间挂在走廊两侧。rooms 写哪种房间（kind 是 data/rooms 里的文件名）、在哪一侧（north/south）、从哪个 x 开始，房间里面长什么样写在 data/rooms。玩家在游戏里按 B 改过以后，改动记在后台名册里，这里只是新公司开张时的样子。 props、windows 是走廊里额外摆的东西（坐标是全局的，单位米；挡住新门的会自动不放）。 stations 是新公司开张时的工位（big 是领导用的大桌），之后由玩家摆放。",
+  "version": 2,
+  "height": 2.9,
+  "scenery": "valley",
+  "spawn": [-12.1, 13.0],
+  "player": {"x": -12.1, "z": 4.9, "yaw": -90},
+  "corridor": {"name": "走廊", "z": [3.5, 6.1], "x": [-13.4, 21.3], "floor": "floor_wood"},
+  "gate": {"side": "south", "x": [-13.4, -10.8], "openings": [{"type": "door", "at": 1.3, "w": 1.3, "outside": true}, {"type": "glass", "at": 0.36, "w": 0.5}, {"type": "glass", "at": 2.24, "w": 0.5}]},
+  "rooms": [
+    {"id": "main", "kind": "hall", "name": "一号办公室", "side": "north", "x": -7},
+    {"id": "main2", "kind": "hall2", "name": "二号办公室", "side": "north", "x": 4},
+    {"id": "boss", "kind": "boss", "name": "老板办公室", "side": "south", "x": -10.8},
+    {"id": "meeting", "kind": "meeting", "name": "会议室", "side": "south", "x": -4.8},
+    {"id": "lounge", "kind": "lounge", "name": "咖啡娱乐间", "side": "south", "x": 2.6},
+    {"id": "lead1", "kind": "leader", "name": "领导办公室 1", "side": "south", "x": 11.1},
+    {"id": "lead2", "kind": "leader", "name": "领导办公室 2", "side": "south", "x": 14.5},
+    {"id": "lead3", "kind": "leader", "name": "领导办公室 3", "side": "south", "x": 17.9}
+  ],
+  "stations": [
+    {"id": "A1", "x": -3.4, "z": -2.75, "rot": 0},
+    {"id": "A2", "x": -1.25, "z": -2.75, "rot": 0},
+    {"id": "A3", "x": 0.9, "z": -2.75, "rot": 0},
+    {"id": "L1", "x": 11.82, "z": 8.45, "rot": 90, "big": true}
+  ],
+  "props": [
+    {"prop": "big_plant", "x": -13.0, "z": 3.92, "rot": 30},
+    {"prop": "bench", "x": -11.0, "z": 3.88},
+    {"prop": "big_plant", "x": -9.3, "z": 3.95, "rot": 60},
+    {"prop": "floor_lamp", "x": -7.5, "z": 3.85},
+    {"prop": "big_plant", "x": 20.9, "z": 3.92, "rot": 20},
+    {"prop": "big_plant", "x": 20.9, "z": 5.68, "rot": 160}
+  ]
+}

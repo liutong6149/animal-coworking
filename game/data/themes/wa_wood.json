@@ -1,0 +1,27 @@
+{
+ "name": "和风原木",
+ "base": "clear_blue",
+ "_说明": "浅色桧木、米白的纸墙、靛蓝的布、榻榻米绿的地毯，点一点朱红。",
+ "slots": {
+  "wood": {"kind": "wood", "color": "#DCC29A", "color2": "#C6A77B", "rough": 0.5},
+  "fabric": {"kind": "fabric", "color": "#3F5D80", "color2": "#4E6D90", "rough": 0.95},
+  "trim": {"color": "#8C7050", "rough": 0.55},
+  "pad": {"kind": "fabric", "color": "#35506F", "color2": "#41607F", "rough": 0.95},
+  "sign": {"color": "#4A3A2C", "rough": 0.55},
+  "accent": {"color": "#C8553D", "rough": 0.6},
+  "cabinet": {"color": "#F4EFE4", "rough": 0.5},
+  "wall": {"kind": "wall", "color": "#F6F1E6", "rough": 0.9},
+  "wall_accent": {"kind": "wall", "color": "#E5D8BF", "rough": 0.9},
+  "ceiling": {"kind": "wall", "color": "#FBF8F1", "rough": 0.95, "energy_from": "bounce"},
+  "skirting": {"color": "#A88B63", "rough": 0.6},
+  "floor": {"kind": "wood", "color": "#E3CCA6", "color2": "#CEB38B", "rough": 0.45},
+  "rug": {"kind": "carpet", "color": "#BDBB8C", "color2": "#ADAB7C", "rough": 1.0},
+  "rug2": {"kind": "carpet", "color": "#EEE8D8", "color2": "#E2DAC4", "rough": 1.0},
+  "sofa": {"kind": "fabric", "color": "#CBB99C", "color2": "#D8C8AD", "rough": 0.95},
+  "floor_wood": {"kind": "wood", "color": "#CAA97A", "color2": "#B49162", "rough": 0.45},
+  "wall_lounge": {"kind": "wall", "color": "#E7ECDD", "rough": 0.9},
+  "floor_gym": {"kind": "carpet", "color": "#706B61", "color2": "#625D54", "rough": 1.0},
+  "wall_gym": {"kind": "wall", "color": "#EEE1CD", "rough": 0.9},
+  "wall_library": {"kind": "wall", "color": "#E4DDC9", "rough": 0.9}
+ }
+}

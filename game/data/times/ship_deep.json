@@ -1,0 +1,14 @@
+{
+ "name": "深空", "order": 13, "scene": "ship", "scenery": ["space"],
+ "_说明": "星际战舰在深空：附近没有行星，只有远处一颗暗蓝的恒星，窗外满天星，屋里的灯偏冷。",
+ "sun": {"yaw": 120, "pitch": -12, "energy": 0.35, "color": "#BFD0FF"},
+ "sky": {"top": "#000000", "horizon": "#05070C", "cloud": "#FFFFFF", "cloud_amount": 0.0, "stars": 0.0, "energy": 1.0},
+ "ceiling": {"energy": 1.3, "light": 2.3, "color": "#E2EAFF"},
+ "lamp": {"energy": 0.7, "light": 0.5, "color": "#FFE2B8"},
+ "exposure": 1.05, "gi": 1.0, "glow": 0.5, "fill": 0.06,
+ "bounce": {"energy": 0.3}, "town": {"energy": 0.0}, "shade": {"energy": 0.4},
+ "fog": 0.0,
+ "flat": {"color": "#DDE4F2", "energy": 0.4},
+ "planet": {"day": 1.0, "show": false},
+ "stars": 1.5
+}

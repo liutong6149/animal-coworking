@@ -1,0 +1,23 @@
+{
+ "name": "布丁鸭",
+ "species": "鸭",
+ "model": "duck",
+ "voice": 1.18,
+ "scale": 1.0,
+ "fur": "#FFD95A",
+ "fur2": "#FFF3B8",
+ "pink": "#FFB08A",
+ "dark": "#C98A2E",
+ "beak": "#F58A2E",
+ "cloth": "#7CB8E8",
+ "cloth_trim": "#5C9ED6",
+ "accent": "#E85D75",
+ "accessories": ["bowtie"],
+ "fit": 0.95,
+ "coats": [
+  {"id": "base", "name": "小黄鸭"},
+  {"id": "white", "name": "白鸭", "fur": "#FCFBF7", "fur2": "#FFFFFF"},
+  {"id": "mallard", "name": "绿头鸭", "fur": "#A98F78", "fur2": "#D9CBB8", "beak": "#E9B83A", "pattern": "hood", "a": "#2F7D5B", "b": "#3E6FC4"},
+  {"id": "grey", "name": "灰鸭", "fur": "#A9B0B8", "fur2": "#E6E9EC", "beak": "#F0A04B"}
+ ]
+}

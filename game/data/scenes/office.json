@@ -1,0 +1,7 @@
+{
+  "_说明": "一种场景一个文件，在设置（O）里切换。layout：第一次换到这个场景时用哪张户型（以后用公司自己改过的那份）；户型文件和房间文件里写同名的 scene 字段（不写算 office）。ready 为 false 的不出现在设置里。",
+  "name": "办公楼",
+  "layout": "starter",
+  "order": 1,
+  "ready": true
+}

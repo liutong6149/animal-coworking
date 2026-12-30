@@ -1,0 +1,22 @@
+# 运行和编辑时生成的
+node_modules/
+game/.godot/
+__pycache__/
+*.tmp
+.tmp*/
+.test_shell/
+shots/
+release/
+# 每台电脑自己的：名册状态、手机钥匙、远程电脑、设置、自己指定的程序位置、缓存
+backend/state*.json*
+backend/phone.json
+backend/remotes.json
+backend/settings.json
+backend/tools.json
+backend/machine.key
+backend/cache/
+backend/sync_backup/
+# 玩的时候的存档和员工的工作文件夹
+play/
+saves/
+workspace/

@@ -1,0 +1,66 @@
+{
+ "name": "公园小镇", "sounds": {"day": [["birds", -10]], "night": [["crickets", -10], ["cicadas", -12]], "rain": [["rain", -6]], "snow": [["wind", -4]]}, "order": 2,
+ "_说明": "早先的窗外，留作备选。格式见 valley.json。",
+ "seed": 7,
+ "level": -0.42,
+ "roll": 0.7,
+ "path_to": 60,
+ "hills": {
+  "south": [30, 90, 20],
+  "north": [26, 80, 18]
+ },
+ "ponds": [
+  [6, 20, 3.5]
+ ],
+ "slots": {
+  "rock": {"kind": "rock", "color": "#8E8C86", "color2": "#5F8040", "rough": 0.92},
+  "water": {"kind": "water", "color": "#6FA79A", "color2": "#1F5560", "rough": 0.05},
+  "horizon": {"kind": "horizon", "color": "#4E7A6C", "color2": "#7F9FBE"},
+  "far_leaf": {"kind": "foliage", "color": "#5F8C44", "color2": "#1F4730", "clumps": 1.0, "gain": 0.8, "color3": "#A88A3E", "mixup": 0.45},
+  "far_pine": {"kind": "foliage", "color": "#3F6E4A", "color2": "#14382C", "clumps": 1.0, "gain": 0.8},
+  "duck_white": {"color": "#FBF6EA", "rough": 0.7, "out": 1},
+  "duck_beak": {"color": "#F2A23A", "rough": 0.6, "out": 1},
+  "ground": {"kind": "ground", "color": "#9CC860", "color2": "#6FA94C", "color3": "#CDBFA4", "rough": 0.95},
+  "grass_blade": {"kind": "foliage", "color": "#B9DD74", "color2": "#5F9A42"},
+  "reed": {"kind": "foliage", "color": "#A8BE66", "color2": "#4F7337"},
+  "plume": {"kind": "foliage", "color": "#F4EAD2", "color2": "#C9B48C"}
+ },
+ "rows": [
+  ["fence", -24, 17, 32, 17, 2.0],
+  ["fence", -24, -13, 32, -13, 2.0],
+  ["fence", -24, -13, -24, 17, 2.0],
+  ["fence", 32, -13, 32, 17, 2.0]
+ ],
+ "place": [
+  ["house", -22, 27, 180, 1.2],
+  ["house", 12, 30, 170, 1.3],
+  ["house", 30, 26, 200, 1.1],
+  ["house", -12, -24, 0, 1.2],
+  ["house", 16, -26, 10, 1.2],
+  ["tree_blossom", -7, 14, 0, 1.1],
+  ["tree_blossom", 9, 14.5, 90, 1.2],
+  ["tree_round", 17, 14, 0, 1.1],
+  ["tree_blossom", -11, -5, 0, 1.1],
+  ["tree_round", 19, -1, 0, 1.0]
+ ],
+ "scatter": [
+  {"prop": "tree_round", "n": 40, "scale": [0.85, 1.35], "x": [-50, 56], "z": [18, 46]},
+  {"prop": "tree_blossom", "n": 16, "scale": [0.9, 1.3], "x": [-40, 48], "z": [14.5, 32]},
+  {"prop": "tree_tall", "n": 26, "scale": [0.9, 1.5], "x": [-50, 56], "z": [18, 46]},
+  {"prop": "tree_round", "n": 30, "scale": [0.85, 1.35], "x": [-50, 56], "z": [-42, -10]},
+  {"prop": "tree_blossom", "n": 10, "scale": [0.9, 1.3], "x": [-40, 48], "z": [-26, -9]},
+  {"prop": "bush", "n": 50, "scale": [0.7, 1.3], "x": [-22, 30], "z": [-11, 16]},
+  {"prop": "flowers", "n": 110, "scale": [0.9, 1.4], "x": [-20, 28], "z": [-8, 16], "clump": 0.5},
+  {"prop": "grass", "n": 9000, "scale": [0.7, 1.5], "x": [-22, 30], "z": [-11, 16.5]},
+  {"prop": "reeds", "n": 14, "scale": [0.7, 1.0], "x": [-2, 14], "z": [14, 26], "shore": [0.1, 1.2]},
+  {"prop": "tree_far", "n": 420, "scale": [1.2, 2.3], "x": [-120, 120], "z": [44, 120]},
+  {"prop": "tree_far", "n": 380, "scale": [1.2, 2.3], "x": [-120, 120], "z": [-118, -40]}
+ ],
+ "horizon": {
+  "mountains": [{"r": 130, "h": 26, "rough": 2.6, "far": 0.15}, {"r": 170, "h": 44, "rough": 1.9, "far": 0.6}],
+  "towns": [{"at": 80, "r": 112, "wide": 120, "h": [6, 20], "base": 10, "far": 0.3, "roof": 0.5}, {"at": -90, "r": 112, "wide": 90, "h": [5, 16], "base": 9, "far": 0.35, "roof": 0.6}]
+ },
+ "critters": {
+  "day": {"n": 20, "x": [-14, 20], "z": [11.5, 16], "size": 0.1, "a": "#FFD45A", "b": "#FFFFFF"}
+ }
+}

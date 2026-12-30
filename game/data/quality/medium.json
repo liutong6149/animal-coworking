@@ -1,0 +1,4 @@
+{
+ "name": "标准", "order": 2,
+ "gi": true, "corner": 2, "ceiling": true, "lamp": true, "soft": 2, "sun": 4096, "msaa": 1, "pixels": 1.9
+}

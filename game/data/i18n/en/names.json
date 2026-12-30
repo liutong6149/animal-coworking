@@ -1,0 +1,5 @@
+{
+  "_说明": "英文版招新人时的名字和职位（格式同 game/data/names.json；2026-12-29，动物工友会3）。名字照中文版的路子：好吃的小东西，短、可爱、好念。已经招进来的员工名字不会变。",
+  "names": ["Mochi", "Bun", "Toffee", "Cocoa", "Maple", "Pudding", "Sesame", "Dumpling", "Chestnut", "Biscuit", "Muffin", "Noodle", "Bean", "Coconut", "Cookie", "Pancake", "Puff", "Berry", "Walnut", "Crumble", "Dango", "Croissant", "Tater", "Pear", "Clementine", "Tofu", "Waffle", "Azuki", "Pistachio", "Peanut", "Pretzel", "Almond", "Custard", "Churro", "Scone", "Matcha", "Malt", "Onigiri", "Sushi", "Latte", "Oolong", "Yuzu", "Lychee", "Blueberry", "Cherry", "Pom", "Kumquat", "Papaya", "Grape", "Pumpkin", "Potato", "Corn", "Radish", "Mushroom", "Lotus", "Meatball", "Jelly", "Cheddar", "Marshmallow", "Nutmeg"],
+  "titles": ["Researcher", "Engineer", "Editor", "Designer", "Tester", "Data analyst", "Assistant", "Illustrator"]
+}

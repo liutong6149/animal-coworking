@@ -1,0 +1,35 @@
+{
+ "_说明": "员工名册。look 对应 game/data/looks 里的形象文件；department 决定接入哪家；model 决定工位等级；station 对应布局文件里的工位编号。",
+ "employees": [
+  {
+   "id": "mochi",
+   "name": "麻薯",
+   "title": "研究员",
+   "role": "staff",
+   "look": "cat",
+   "department": "claude",
+   "model": "haiku",
+   "station": "A1"
+  },
+  {
+   "id": "doubao",
+   "name": "豆包",
+   "title": "工程师",
+   "role": "staff",
+   "look": "shiba",
+   "department": "claude",
+   "model": "sonnet",
+   "station": "A2"
+  },
+  {
+   "id": "naitang",
+   "name": "奶糖",
+   "title": "编辑",
+   "role": "staff",
+   "look": "random",
+   "department": "claude",
+   "model": "haiku",
+   "station": "A3"
+  }
+ ]
+}

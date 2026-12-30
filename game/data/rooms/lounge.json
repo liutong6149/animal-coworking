@@ -1,0 +1,52 @@
+{
+  "map": "#FFE2B5",
+  "name": "咖啡娱乐间",
+  "note": "没活的小动物来这里喝咖啡、打球、打游戏",
+  "w": 8.5,
+  "d": 4,
+  "floor": "floor_wood",
+  "paint": "wall_lounge",
+  "lights": [3, 1],
+  "no_desks": true,
+  "front": [
+    {"type": "glass", "at": 1.15, "w": 1.6},
+    {"type": "glass", "at": 3.25, "w": 2.2},
+    {"type": "door", "at": 5.1, "w": 1.1}
+  ],
+  "back": [
+    {"at": 1.1, "w": 2.2},
+    {"at": 3.2, "w": 2.2},
+    {"at": 7.3, "w": 2.2}
+  ],
+  "side": [],
+  "desks": [],
+  "props": [
+    {"prop": "rug", "x": 1.05, "z": 1.4, "rot": 90},
+    {"prop": "tv_stand", "x": 0.32, "z": 1.4, "rot": 90},
+    {"prop": "sofa", "x": 1.95, "z": 1.4, "rot": -90},
+    {"prop": "coffee_bar", "x": 5, "z": 3.58, "rot": 180},
+    {"prop": "water_cooler", "x": 6.38, "z": 3.7, "rot": 180},
+    {"prop": "pingpong", "x": 6.9, "z": 1.85},
+    {"prop": "snack_machine", "x": 7.9, "z": 0.47},
+    {"prop": "beanbag", "x": 0.6, "z": 3.35, "rot": 145},
+    {"prop": "beanbag", "x": 7.95, "z": 3.35, "rot": -140},
+    {"prop": "picture", "x": 6.65, "y": 1.65, "z": 0.125},
+    {"prop": "floor_lamp", "x": 0.3, "z": 0.35},
+    {"prop": "cafe_table", "x": 3.8, "z": 1.45},
+    {"prop": "stool", "x": 3.18, "z": 1.45},
+    {"prop": "stool", "x": 4.42, "z": 1.45}
+  ],
+  "spots": [
+    {"act": "coffee", "x": 5.55, "z": 2.95, "face": 0},
+    {"act": "coffee", "x": 4.45, "z": 2.95, "face": 0},
+    {"act": "game", "x": 1.9, "y": 0.455, "z": 1, "face": -90, "from": [1.22, 1]},
+    {"act": "game", "x": 1.9, "y": 0.455, "z": 1.8, "face": -90, "from": [1.22, 1.8]},
+    {"act": "pong", "x": 5.6, "z": 1.85, "face": 90},
+    {"act": "pong", "x": 8.16, "z": 1.85, "face": -90},
+    {"act": "nap", "x": 0.62, "y": 0.3, "z": 3.3, "face": 145, "from": [1.1, 2.7]},
+    {"act": "nap", "x": 7.92, "y": 0.3, "z": 3.3, "face": -140, "from": [7.4, 2.8]},
+    {"act": "coffee", "x": 3.18, "y": 0.43, "z": 1.45, "face": 90, "from": [3.18, 2.1]},
+    {"act": "coffee", "x": 4.42, "y": 0.43, "z": 1.45, "face": -90, "from": [4.42, 2.1]}
+  ],
+  "order": 5
+}

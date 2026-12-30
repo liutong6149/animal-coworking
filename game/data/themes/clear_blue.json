@@ -1,0 +1,355 @@
+{
+ "name": "清爽蓝白",
+ "slots": {
+  "facade": {
+   "kind": "siding",
+   "color": "#B98A5C",
+   "color2": "#8A6040",
+   "rough": 0.85,
+   "out": 1
+  },
+  "brass": {
+   "color": "#F2C04A",
+   "rough": 0.35,
+   "metal": 0.3
+  },
+  "wood": {
+   "kind": "wood",
+   "color": "#D9AE7C",
+   "color2": "#C4915C",
+   "rough": 0.55
+  },
+  "fabric": {
+   "kind": "fabric",
+   "color": "#44608F",
+   "color2": "#5A78A8",
+   "rough": 0.95
+  },
+  "trim": {
+   "color": "#2B3A57",
+   "rough": 0.5
+  },
+  "trim_light": {
+   "color": "#F1F3F6",
+   "rough": 0.5
+  },
+  "metal": {
+   "color": "#C9CDD3",
+   "rough": 0.3,
+   "metal": 0.9
+  },
+  "metal_dark": {
+   "color": "#333B4A",
+   "rough": 0.45,
+   "metal": 0.3
+  },
+  "plastic_dark": {
+   "color": "#262C38",
+   "rough": 0.5
+  },
+  "cabinet": {
+   "color": "#EEF0F3",
+   "rough": 0.45
+  },
+  "accent": {
+   "color": "#F0733F",
+   "rough": 0.6
+  },
+  "accent2": {
+   "color": "#F6BE4B",
+   "rough": 0.7
+  },
+  "key": {
+   "color": "#F3F1EC",
+   "rough": 0.6
+  },
+  "key_dark": {
+   "color": "#7F8CA3",
+   "rough": 0.6
+  },
+  "pad": {
+   "kind": "fabric",
+   "color": "#37496B",
+   "color2": "#43577C",
+   "rough": 0.95
+  },
+  "ceramic": {
+   "color": "#F8F6F1",
+   "rough": 0.18
+  },
+  "coffee": {
+   "color": "#3A2216",
+   "rough": 0.1
+  },
+  "soil": {
+   "color": "#4A3426",
+   "rough": 1.0
+  },
+  "paper": {
+   "color": "#FBFAF6",
+   "rough": 0.9
+  },
+  "ink": {
+   "color": "#7C8798",
+   "rough": 0.9
+  },
+  "line": {
+   "color": "#4A332C",
+   "rough": 0.7
+  },
+  "leaf": {
+   "kind": "leaf",
+   "color": "#4E9A4B",
+   "color2": "#2F7A3F",
+   "rough": 0.55
+  },
+  "leaf_light": {
+   "kind": "leaf",
+   "color": "#86C25A",
+   "color2": "#5CA64B",
+   "rough": 0.55
+  },
+  "lamp_glow": {
+   "kind": "glow",
+   "color": "#FFE2B0",
+   "energy_from": "lamp"
+  },
+  "light_panel": {
+   "kind": "glow",
+   "color": "#FFFDF8",
+   "energy_from": "ceiling"
+  },
+  "sign": {
+   "color": "#22314F",
+   "rough": 0.5
+  },
+  "cardboard": {
+   "color": "#C89B66",
+   "rough": 0.95
+  },
+  "rug": {
+   "kind": "carpet",
+   "color": "#F2C46B",
+   "color2": "#E8B354",
+   "rough": 1.0
+  },
+  "rug2": {
+   "kind": "carpet",
+   "color": "#F8E6BF",
+   "color2": "#F1D9A6",
+   "rough": 1.0
+  },
+  "wall": {
+   "kind": "wall",
+   "color": "#F4F6F8",
+   "rough": 0.9
+  },
+  "wall_accent": {
+   "kind": "wall",
+   "color": "#BFD6EA",
+   "rough": 0.9
+  },
+  "ceiling": {
+   "kind": "wall",
+   "color": "#FAFAFA",
+   "rough": 0.95,
+   "energy_from": "bounce"
+  },
+  "skirting": {
+   "color": "#2B3A57",
+   "rough": 0.6
+  },
+  "floor": {
+   "kind": "carpet",
+   "color": "#5F87B8",
+   "color2": "#4C74A6",
+   "rough": 1.0
+  },
+  "grass": {
+   "kind": "lawn",
+   "color": "#8FCB62",
+   "color2": "#6FB553",
+   "rough": 1.0
+  },
+  "tree": {
+   "kind": "foliage",
+   "color": "#A6DB6B",
+   "color2": "#3F8F4C",
+   "rough": 0.9
+  },
+  "nose": {
+   "color": "#5B3A34",
+   "rough": 0.25
+  },
+  "eye": {
+   "color": "#1C1412",
+   "rough": 0.06
+  },
+  "eye_shine": {
+   "kind": "glow",
+   "color": "#FFFFFF",
+   "energy": 0.9
+  },
+  "trunk": {
+   "color": "#8A6447",
+   "rough": 1.0
+  },
+  "tree_core": {
+   "color": "#3E8746",
+   "rough": 1.0
+  },
+  "blossom": {
+   "kind": "foliage",
+   "color": "#FFDCE8",
+   "color2": "#EE92B4",
+   "rough": 0.9
+  },
+  "blossom_core": {
+   "color": "#E48FAE",
+   "rough": 1.0
+  },
+  "grass_blade": {
+   "kind": "foliage",
+   "color": "#A9DC72",
+   "color2": "#64AC4E",
+   "rough": 0.9
+  },
+  "hill": {
+   "kind": "lawn",
+   "color": "#86C36B",
+   "color2": "#69AE62",
+   "rough": 1.0
+  },
+  "petal_a": {
+   "color": "#FF9DBB",
+   "rough": 0.7
+  },
+  "petal_b": {
+   "color": "#FFF6EC",
+   "rough": 0.7
+  },
+  "petal_c": {
+   "color": "#FFD766",
+   "rough": 0.7
+  },
+  "petal_d": {
+   "color": "#BDA7F2",
+   "rough": 0.7
+  },
+  "petal_heart": {
+   "color": "#F7A531",
+   "rough": 0.7
+  },
+  "flower_a": {
+   "color": "#FFFFFF",
+   "rough": 0.8
+  },
+  "flower_b": {
+   "color": "#F58FB0",
+   "rough": 0.8
+  },
+  "stone": {
+   "color": "#D9D3C7",
+   "rough": 0.95
+  },
+  "house_wall": {
+   "color": "#FFF4E2",
+   "rough": 0.9
+  },
+  "house_roof": {
+   "color": "#E0765A",
+   "rough": 0.85
+  },
+  "house_door": {
+   "color": "#8A5B3C",
+   "rough": 0.8
+  },
+  "house_window": {
+   "kind": "glow",
+   "color": "#FFE9A8",
+   "energy_from": "town"
+  },
+  "floor_wood": {
+   "kind": "wood",
+   "color": "#D9B083",
+   "color2": "#C29463",
+   "rough": 0.45
+  },
+  "sofa": {
+   "kind": "fabric",
+   "color": "#7FA3CF",
+   "color2": "#93B4DB",
+   "rough": 0.95
+  },
+  "water_bottle": {
+   "color": "#9FD0F2",
+   "rough": 0.08
+  },
+  "lamp_shade": {
+   "kind": "glow",
+   "color": "#FFF0D2",
+   "energy_from": "shade"
+  },
+  "glass": {
+   "color": "#D8EEF8"
+  },
+  "glove_line": {
+   "color": "#D9C7AE",
+   "rough": 0.85
+  },
+  "glove": {
+   "color": "#FFF7EC",
+   "rough": 0.85
+  },
+  "net": {
+   "color": "#E9EDF3",
+   "rough": 0.9
+  },
+  "floor_mint": {
+   "kind": "carpet",
+   "color": "#7FB5A6",
+   "color2": "#6AA393",
+   "rough": 1.0
+  },
+  "phone_glow": {
+   "kind": "glow",
+   "color": "#BFE3FF",
+   "energy": 0.9
+  },
+  "wall_mint": {
+   "kind": "wall",
+   "color": "#4FA894",
+   "rough": 0.9
+  },
+  "door": {
+   "color": "#E9EEF3",
+   "rough": 0.55
+  },
+  "wall_lounge": {
+   "kind": "wall",
+   "color": "#FFE9C9",
+   "rough": 0.9
+  },
+  "floor_gym": {
+   "kind": "carpet",
+   "color": "#59677F",
+   "color2": "#4B5870",
+   "rough": 1.0
+  },
+  "wall_gym": {
+   "kind": "wall",
+   "color": "#FFE0D2",
+   "rough": 0.9
+  },
+  "wall_cafe": {
+   "kind": "wall",
+   "color": "#FFF1C9",
+   "rough": 0.9
+  },
+  "wall_library": {
+   "kind": "wall",
+   "color": "#D8E4DA",
+   "rough": 0.9
+  }
+ }
+}

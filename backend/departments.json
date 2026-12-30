@@ -1,0 +1,27 @@
+{
+  "_说明": "一条对应一家 agent（字段名沿用 department）。available=false 的在游戏里显示为'筹备中'。 dress 是这家员工的衣服颜色，color 是屏幕和名牌的颜色。加一家：写一个 adapters/xxx.js，再把这里改成 true。 models 是招人时能选的档位：id 存在名册里，tier 决定显示器数量，model 是真正的模型名（不写就用 id），effort 是思考深浅。efforts 是玩家能自己选的深浅（没写就不能选），不选就按 models 里写的或模型自己的来。模型换代时只改这里的 model。 more=true 表示还能从现查的名单里选别的模型，about 是选中这家时的提醒。",
+  "departments": [
+    { "id": "claude",  "name": "Claude",  "runtime": "claude_code", "available": true,  "color": "#D97B4F", "dress": { "cloth": "#9E3F2B", "cloth_trim": "#F6DFC8" }, "efforts": ["low", "medium", "high", "xhigh", "max"], "models": [
+      { "id": "haiku",  "tier": 1, "name": "轻快", "note": "快、省额度" },
+      { "id": "sonnet", "tier": 2, "name": "均衡", "note": "日常主力" },
+      { "id": "opus",   "tier": 3, "name": "资深", "note": "能力强" },
+      { "id": "fable",  "tier": 4, "name": "专家", "note": "最强、最费额度" }] },
+    { "id": "chatgpt", "name": "Codex", "runtime": "codex",       "available": true,  "color": "#3E9C86", "dress": { "cloth": "#2F9079", "cloth_trim": "#DDF2E8" }, "efforts": ["low", "medium", "high", "xhigh", "max"], "models": [
+      { "id": "luna",   "tier": 1, "name": "轻快", "note": "快、省额度", "model": "gpt-6-luna", "effort": "medium" },
+      { "id": "sol",    "tier": 2, "name": "均衡", "note": "日常主力", "model": "gpt-6.2-sol", "effort": "medium" },
+      { "id": "astra",  "tier": 3, "name": "资深", "note": "能力最强", "model": "gpt-6.3-astra", "effort": "medium" },
+      { "id": "astra+", "tier": 4, "name": "专家", "note": "同一个模型，想得更久，更费额度", "model": "gpt-6.3-astra", "effort": "xhigh" }] },
+    { "id": "opencode", "name": "OpenCode", "runtime": "opencode", "available": true, "more": true, "color": "#5B6785", "dress": { "cloth": "#3B4252", "cloth_trim": "#F2C14E" },
+      "about": "不用登录就能用免费模型，名单会变。轻快、均衡这两个官方写明不留存对话；“更多”里有些免费模型会拿对话去改进模型，别给它们看私密的东西。", "models": [
+      { "id": "deepseek", "tier": 1, "name": "轻快", "note": "DeepSeek V4.1 Flash，免费", "model": "opencode/deepseek-v4.1-flash-free" },
+      { "id": "hy4",      "tier": 2, "name": "均衡", "note": "混元 Hy4 Flash，免费", "model": "opencode/hy4-flash-free" }] },
+    { "id": "gemini",  "name": "Gemini",  "runtime": "gemini_cli",  "available": true,  "color": "#4C7DE0", "dress": { "cloth": "#4C7DE0", "cloth_trim": "#E3ECFF" },
+      "about": "用你自己装好、登录好的 Gemini CLI。2026 年 6 月起个人 Google 账号（免费、AI Pro / Ultra）改用 Antigravity CLI，不能再用 Gemini CLI；能用的是 Gemini API key、Vertex AI，或者公司的 Gemini Code Assist。", "models": [
+      { "id": "flash-lite", "tier": 1, "name": "轻快", "note": "快、省额度", "model": "flash-lite" },
+      { "id": "flash",      "tier": 2, "name": "均衡", "note": "日常主力", "model": "flash" },
+      { "id": "pro",        "tier": 3, "name": "资深", "note": "能力强", "model": "pro" }] },
+    { "id": "demo",    "name": "模拟",    "runtime": "mock",        "available": true,  "color": "#9AA0A8", "dress": { "cloth": "#8E959E", "cloth_trim": "#E6E8EB" },
+      "about": "假装干活，看看游戏怎么玩：会想、会写、会交付假的东西。不接任何模型，不花额度。", "models": [
+      { "id": "demo", "tier": 1, "name": "模拟", "note": "不接模型" }] }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+ "_\u8bf4\u660e": "小动物能戴的东西。at 是挂在哪里：face 脸前、top 头顶、side 头侧、neck 领口；bulky 表示占地方，手臂要绕开。tints 是主色，每只随机一种。模型在 assets/models/accessories，由 art/scripts/wears.py 生成。",
+ "tints": ["#F0733F", "#E85D75", "#3FA7A0", "#F2C14E", "#7A6BC8", "#4C8FD9", "#6BAF5B", "#D9534F"],
+ "items": {
+  "glasses": {"name": "眼镜", "at": "face"},
+  "sunglasses": {"name": "墨镜", "at": "face"},
+  "headphones": {"name": "耳机", "at": "top", "bulky": true, "fixed": true},
+  "necktie": {"name": "领带", "at": "neck"},
+  "bowtie": {"name": "领结", "at": "neck"},
+  "scarf": {"name": "围巾", "at": "neck"},
+  "ribbon": {"name": "蝴蝶结", "at": "side", "down": 0.0},
+  "daisy": {"name": "小花", "at": "side"},
+  "beret": {"name": "贝雷帽", "at": "top", "down": 0.022, "tilt": [4, -9]},
+  "beanie": {"name": "毛线帽", "at": "top", "down": 0.036},
+  "cap": {"name": "棒球帽", "at": "top", "down": 0.030, "tilt": [-3, 0]},
+  "party_hat": {"name": "派对帽", "at": "top", "down": 0.012, "tilt": [0, -6]},
+  "crown": {"name": "小皇冠", "at": "top", "down": 0.008, "tilt": [3, -7]},
+  "sprout": {"name": "小豆芽", "at": "top"},
+  "mandarin": {"name": "小橘子", "at": "top", "tint": "#F59A2E", "down": 0.004},
+  "helmet": {"name": "宇航头盔", "at": "neck", "fixed": true, "bulky": true, "outfit": true, "off_to_eat": true},
+  "fleet_badge": {"name": "舰队徽章", "at": "neck", "outfit": true}
+ }
+}

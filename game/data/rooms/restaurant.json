@@ -1,0 +1,48 @@
+{
+  "map": "#FFE9A9",
+  "name": "餐厅",
+  "note": "自助餐台和两张圆桌，坐下来吃点东西",
+  "optional": true,
+  "w": 8,
+  "d": 4.8,
+  "floor": "floor_wood",
+  "paint": "wall_cafe",
+  "lights": [3, 1],
+  "no_desks": true,
+  "front": [
+    {"type": "door", "at": 1.0, "w": 1.1},
+    {"type": "glass", "at": 3.5, "w": 2.8},
+    {"type": "glass", "at": 6.4, "w": 2.2}
+  ],
+  "back": [
+    {"at": 1.9, "w": 2.4},
+    {"at": 4.8, "w": 2.4}
+  ],
+  "side": [],
+  "desks": [],
+  "props": [
+    {"prop": "dining_table", "x": 1.95, "z": 2.85},
+    {"prop": "dining_table", "x": 4.85, "z": 2.85},
+    {"prop": "pendant", "x": 1.95, "y": 2.9, "z": 2.85},
+    {"prop": "pendant", "x": 4.85, "y": 2.9, "z": 2.85},
+    {"prop": "stool", "x": 1.95, "z": 2.11}, {"prop": "stool", "x": 1.95, "z": 3.59}, {"prop": "stool", "x": 1.21, "z": 2.85}, {"prop": "stool", "x": 2.69, "z": 2.85},
+    {"prop": "stool", "x": 4.85, "z": 2.11}, {"prop": "stool", "x": 4.85, "z": 3.59}, {"prop": "stool", "x": 4.11, "z": 2.85}, {"prop": "stool", "x": 5.59, "z": 2.85},
+    {"prop": "buffet", "x": 7.52, "z": 2.5, "rot": -90},
+    {"prop": "water_cooler", "x": 7.6, "z": 4.4, "rot": 180},
+    {"prop": "big_plant", "x": 0.42, "z": 4.35, "rot": 40},
+    {"prop": "picture", "x": 0.125, "y": 1.65, "z": 2.4, "rot": 90}
+  ],
+  "spots": [
+    {"act": "eat", "x": 1.95, "y": 0.43, "z": 2.11, "face": 0, "from": [1.95, 1.5]},
+    {"act": "eat", "x": 1.95, "y": 0.43, "z": 3.59, "face": 180, "from": [1.95, 4.2]},
+    {"act": "eat", "x": 1.21, "y": 0.43, "z": 2.85, "face": 90, "from": [0.65, 2.85]},
+    {"act": "eat", "x": 2.69, "y": 0.43, "z": 2.85, "face": -90, "from": [3.3, 2.85]},
+    {"act": "eat", "x": 4.85, "y": 0.43, "z": 2.11, "face": 0, "from": [4.85, 1.5]},
+    {"act": "eat", "x": 4.85, "y": 0.43, "z": 3.59, "face": 180, "from": [4.85, 4.2]},
+    {"act": "eat", "x": 4.11, "y": 0.43, "z": 2.85, "face": 90, "from": [3.5, 2.85]},
+    {"act": "eat", "x": 5.59, "y": 0.43, "z": 2.85, "face": -90, "from": [6.2, 2.85]},
+    {"act": "eat", "x": 6.72, "z": 1.9, "face": 90},
+    {"act": "eat", "x": 6.72, "z": 3.1, "face": 90}
+  ],
+  "order": 7
+}

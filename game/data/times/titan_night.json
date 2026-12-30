@@ -1,0 +1,12 @@
+{
+ "name": "长夜", "order": 32, "scene": "ship", "scenery": ["titan"],
+ "_说明": "泰坦的夜（一夜有地球上的八天那么长）：雾霾变成深褐色，屋里的灯偏暖。",
+ "sun": {"yaw": 30, "pitch": -50, "energy": 0.1, "color": "#C08050"},
+ "sky": {"top": "#22120A", "horizon": "#5A3418", "cloud": "#5E3C22", "cloud_amount": 0.85, "stars": 0.0, "energy": 0.6},
+ "ceiling": {"energy": 0.9, "light": 2.4, "color": "#FFE4C4"},
+ "lamp": {"energy": 3.0, "light": 0.7, "color": "#FFC27A"},
+ "exposure": 1.25, "gi": 0.8, "glow": 0.6, "fill": 0.14,
+ "bounce": {"energy": 0.0}, "town": {"energy": 0.0}, "shade": {"energy": 2.0},
+ "fog": 2.2, "up": 0.08,
+ "flat": {"color": "#C8A890", "energy": 0.18}
+}

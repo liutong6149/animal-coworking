@@ -1,0 +1,43 @@
+{
+ "name": "夜晚", "order": 2,
+ "sun": {
+  "yaw": 62,
+  "pitch": -35,
+  "energy": 0.22,
+  "color": "#9DB8FF"
+ },
+ "sky": {
+  "top": "#0B1636",
+  "horizon": "#33406E",
+  "cloud": "#2A345C",
+  "cloud_amount": 0.45,
+  "stars": 0.8,
+  "energy": 0.9
+ },
+ "ceiling": {
+  "energy": 0.55,
+  "light": 0.45,
+  "color": "#FFE3C2"
+ },
+ "lamp": {
+  "energy": 5.0,
+  "light": 1.1,
+  "color": "#FFC27A"
+ },
+ "exposure": 1.35,
+ "gi": 0.7,
+ "glow": 0.7,
+ "fill": 0.16,
+ "bounce": {
+  "energy": 0.0
+ },
+ "town": {
+  "energy": 2.2
+ },
+ "shade": {
+  "energy": 2.4
+ },
+ "fog": 0.5,
+ "up": 0.09,
+ "flat": {"color": "#C9B6B0", "energy": 0.16}
+}

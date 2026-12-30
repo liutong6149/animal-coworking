@@ -1,0 +1,23 @@
+{
+ "name": "奶糖兔",
+ "species": "兔",
+ "model": "bunny",
+ "voice": 1.26,
+ "scale": 1.0,
+ "fur": "#F6EFE8",
+ "fur2": "#FFFFFF",
+ "pink": "#FFBFC4",
+ "dark": "#8A6E62",
+ "cloth": "#F2A0A8",
+ "cloth_trim": "#E08791",
+ "accent": "#F0733F",
+ "accessories": ["scarf"],
+ "fit": 0.96,
+ "coats": [
+  {"id": "base", "name": "奶白"},
+  {"id": "grey", "name": "灰兔", "fur": "#A39C99", "fur2": "#F2EEEA"},
+  {"id": "choco", "name": "巧克力", "fur": "#7E5943", "fur2": "#E9CFB2"},
+  {"id": "dutch", "name": "花兔", "fur": "#FCF9F5", "fur2": "#FFFFFF", "pattern": "patch", "a": "#5A4A46", "b": "#B98A63", "grain": 7.5, "cover": 0.4},
+  {"id": "lilac", "name": "丁香", "fur": "#C9BBC8", "fur2": "#F8F2F6"}
+ ]
+}
